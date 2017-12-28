@@ -1,3 +1,5 @@
+<div align="justify">
+
 To create a new project go to `Project > Create JavaScript Project`. 
 
 <p align="center">
@@ -30,3 +32,5 @@ In this example we are going to see how create a type of a JavaScript project. S
 </p>
 
 Some other type of JavaScript projects could take more time to complete the creation process.
+
+</div>
