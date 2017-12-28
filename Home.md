@@ -11,8 +11,8 @@ This is a **[Sublime Text 3](https://www.sublimetext.com/) plugin** that helps y
 
 In order to work properly, this plugin has some dependencies:
 
-- Node.js and npm ([nodejs.org](https://nodejs.org) or [nvm](https://github.com/creationix/nvm))
-- TerminalView sublime text plugin ([TerminalView](https://github.com/Wramberg/TerminalView)) 
+- **Node.js** and **npm** ([nodejs.org](https://nodejs.org) or [nvm](https://github.com/creationix/nvm))
+- **TerminalView** sublime text plugin ([TerminalView](https://github.com/Wramberg/TerminalView)) 
 
 
 ### Flow Requirements
