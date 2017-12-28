@@ -1,3 +1,5 @@
+<div align="justify">
+
 Welcome to the JavaScriptEnhancements wiki!
 
 This is a **[Sublime Text 3](https://www.sublimetext.com/) plugin** that helps you to create, develop and manage JavaScript projects.
@@ -24,3 +26,5 @@ It will use [Flow](https://github.com/facebook/flow) for type checking and auto-
 - Windows (64-bit)
 
 You can find more information about Flow on [flow.org](https://flow.org)
+
+</div>
