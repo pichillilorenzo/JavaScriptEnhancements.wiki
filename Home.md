@@ -16,6 +16,9 @@ In order to work properly, this plugin has some dependencies:
 - **Node.js** and **npm** ([nodejs.org](https://nodejs.org) or [nvm](https://github.com/creationix/nvm))
 - **TerminalView** sublime text plugin ([TerminalView](https://github.com/Wramberg/TerminalView)) 
 
+**Not required**, but really **useful** for typescript files:
+
+- **TypeScript** sublime text plugin ([TypeScript](https://github.com/Microsoft/TypeScript-Sublime-Plugin)) 
 
 ### Flow Requirements
 
