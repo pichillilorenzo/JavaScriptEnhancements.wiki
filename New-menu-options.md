@@ -1,3 +1,5 @@
+<div align="justify">
+
 After the creation process in your Sublime Text menu will appear new items under **`Project`** and **`Tools`**:
 
 **`Project`** items:
@@ -17,3 +19,5 @@ After the creation process in your Sublime Text menu will appear new items under
 </p>
 
 There could also other items about cordova, ionic, etc. projects. They will be explained later.
+
+</div>
