@@ -1,5 +1,3 @@
-## npm/yarn scripts and other menu options
-
 After the creation process in your Sublime Text menu will appear new items under `Project` and `Tools`:
 
 <p align="center">
