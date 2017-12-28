@@ -21,5 +21,13 @@ In our example, this is the resultant window.
   <img src="https://drive.google.com/uc?authuser=0&id=12HK3o1Aj4ieGWhJ4G-jEf9Hg1aIPKQma&export=download" />
 </p>
 
-In the next chapters we will see how to create different type of projects, considering also old projects started before using this plugin.
+## Creating a Cordova, Ionic, etc. project
+
+In this example we are going to see how create a type of a JavaScript project. So go to `Project > Create JavaScript Project` and then select `cordova`. After all the steps previously seen, it will appear a new Sublime Text view with a terminal opened. At the end of the creation process, the resultant view will be something like this:
+
+<p align="center">
+  <img src="https://drive.google.com/uc?authuser=0&id=1lmCUd0CuSsXKWLyKjiYvS1lb0V4ld0d0&export=download" />
+</p>
+
+Some other type of JavaScript projects could take more time to complete the creation process.
 
