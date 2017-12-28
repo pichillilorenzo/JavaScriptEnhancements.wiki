@@ -1,0 +1,30 @@
+Type checking is done by Flow. To permit Flow to type check your files in the project, you must add the `// @flow` comment (see how it works: [Flow - Docs](https://flow.org/en/docs/)). To see what is the error, go with the cursor to the editor gutter, near the white dot. It will appear a red box with the error, like that:
+
+<p align="center">
+  <img src="https://drive.google.com/uc?authuser=0&id=1r8IDItL03tPFwCCsTIdW54rRpascnHAF&export=download" />
+</p>
+
+Errors will be shown also at the bottom of the editor:
+
+<p align="center">
+  <img src="https://drive.google.com/uc?authuser=0&id=1L0vvGKe1n_4AkEahY6kAgPzChLYurV5K&export=download" />
+</p>
+
+To be able to apply the Flow type checking also in a file that is not an element of a project, you could activate the option in `Tools > JavaScript Enhancements > Flow > Use Flow checker on current view (Not used in project)`:
+
+<p align="center">
+  <img src="https://drive.google.com/uc?authuser=0&id=1vu4zTSUnasP1FRCDW2YZCHhEzgkvJlvQ&export=download" />
+</p>
+
+You can navigate errors in a project using:
+
+Shortcut | Description
+--- | ---
+`ctrl` + `alt` + `c` | Go to next JavaScript error
+`ctrl` + `alt` + `v` | Go to previous JavaScript error
+
+or opening the Sublime Text Command Palette and typing `Flow: `:
+
+<p align="center">
+  <img src="https://drive.google.com/uc?authuser=0&id=1qyNwc6AsnJY8NR0glaPj2Z1L-RIsbFRb&export=download" />
+</p>
