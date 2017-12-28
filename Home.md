@@ -1,3 +1,26 @@
 Welcome to the JavaScriptEnhancements wiki!
 
-This is a **[Sublime Text 3](https://www.sublimetext.com/) plugin** that helps you to create, develop and manage JavaScript projects. It **requires** node.js and npm on your system in order to work properly ([nodejs.org](https://nodejs.org) or [nvm](https://github.com/creationix/nvm)) and [TerminalView](https://github.com/Wramberg/TerminalView) plugin. It will use [Flow](https://github.com/facebook/flow) for type checking and auto-completions.
+This is a **[Sublime Text 3](https://www.sublimetext.com/) plugin** that helps you to create, develop and manage JavaScript projects.
+
+## OS supported now
+
+- Linux (64-bit)
+- Mac OS X 
+
+## Dependencies
+
+In order to work properly, this plugin has some dependencies:
+
+- Node.js and npm ([nodejs.org](https://nodejs.org) or [nvm](https://github.com/creationix/nvm))
+- TerminalView sublime text plugin ([TerminalView](https://github.com/Wramberg/TerminalView)) 
+
+
+### Flow Requirements
+
+It will use [Flow](https://github.com/facebook/flow) for type checking and auto-completions.
+
+- Mac OS X
+- Linux (64-bit)
+- Windows (64-bit)
+
+You can find more information about Flow on [flow.org](https://flow.org)
