@@ -15,3 +15,5 @@ After the creation process in your Sublime Text menu will appear new items under
 <p align="center">
   <img src="https://drive.google.com/uc?authuser=0&id=1GFaEDMwTHMU4TxgC2FMI-KUtdNznCxUU&export=download" />
 </p>
+
+There could also other items about cordova, ionic, etc. projects. They will be explained later.
