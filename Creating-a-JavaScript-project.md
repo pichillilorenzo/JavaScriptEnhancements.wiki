@@ -14,5 +14,10 @@ It will prompt to you a list of possible type of projects. Choose one and then i
   <img src="https://drive.google.com/uc?authuser=0&id=1mT_OQLdXNnWp1SY8y_dMolXcmSJ9wmlD&export=download" />
 </p>
 
-After that, depending on the project type, it could appear a new view with a terminal opened in it. In this case, please wait the process to complete. In the next chapters we will see how to create different type of projects, considering also old projects started before using this plugin.
+After that, depending on the project type, it could appear a new view with a terminal opened in it, so in that case please wait the process to complete. 
+
+<p align="center">
+  <img src="https://drive.google.com/uc?authuser=0&id=1mT_OQLdXNnWp1SY8y_dMolXcmSJ9wmlD&export=download" />
+</p>
+In the next chapters we will see how to create different type of projects, considering also old projects started before using this plugin.
 
