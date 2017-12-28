@@ -1,2 +1,2 @@
 - [Home](/pichillilorenzo/JavaScriptEnhancements/wiki)
-- [Creating a project](/pichillilorenzo/JavaScriptEnhancements/wiki/Creating-a-project)
+- [Creating a JavaScript project](/pichillilorenzo/JavaScriptEnhancements/wiki/Creating-a-JavaScript-project)
