@@ -27,7 +27,8 @@ Default setting files:
   "build_flow": {
     "source_folders": [],
     "destination_folder": "",
-    "options": []
+    "options": [],
+    "on_save": true
   },
   "flow_checker_enabled": true,
   "flow_cli_custom_path": "",
@@ -37,6 +38,6 @@ Default setting files:
   }
 }
 ```
-All the paths could be absolute or relative to the path project (without considering the `.je-project-settings` folder!!!). If you want use Yarn, set `"use_yarn": true`. `"conf_file"` contains the path of the configuration file for jsdoc. `"build_flow"` will be used for building the application after clicking `Tools > Build Flow`. `"source_folders"` represents a list of files or directories that must be compiled. `"destination_folder"` represents the destination folder after the compilation. `"options"` is a list of parameters that will be added to the `flow-remove-types` command (more info [here](https://github.com/flowtype/flow-remove-types)).
+All the paths could be absolute or relative to the path project (without considering the `.je-project-settings` folder!!!). If you want use Yarn, set `"use_yarn": true`. `"conf_file"` contains the path of the configuration file for jsdoc. `"build_flow"` will be used for building the application after clicking `Tools > Build Flow`. `"source_folders"` represents a list of files or directories that must be compiled. `"destination_folder"` represents the destination folder after the compilation. `"options"` is a list of parameters that will be added to the `flow-remove-types` command (more info [here](https://github.com/flowtype/flow-remove-types)). `"on_save": true` means that when you save a javascript file in your project, it will compile the project automatically.
 
 </div>
