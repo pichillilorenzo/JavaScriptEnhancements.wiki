@@ -2,7 +2,7 @@
 
 The `.je-project-settings` folder inside your project will contain all your project settings, also about cordova, ionic, etc.
 
-Default setting files:
+Default setting files of an empty project:
 * **`bookmarks.json`**: it will contain all your project bookmarks.
 * **`project_details`**: it will contain all your project details such as the project name, author, etc. The default value is:
 ```
