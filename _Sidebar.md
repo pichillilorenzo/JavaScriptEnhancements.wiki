@@ -3,4 +3,5 @@
   * [New menu options](/pichillilorenzo/JavaScriptEnhancements/wiki/New-menu-options)
 * [Auto completions](/pichillilorenzo/JavaScriptEnhancements/wiki/Auto-completions)
 * [Errors and linting](/pichillilorenzo/JavaScriptEnhancements/wiki/Errors-and-linting)
+* [Global settings](/pichillilorenzo/JavaScriptEnhancements/wiki/Global-settings)
 * [Project settings](/pichillilorenzo/JavaScriptEnhancements/wiki/Project-settings)
