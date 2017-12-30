@@ -1,12 +1,12 @@
 <div align="justify">
 
-Create a new Ionic v2 project (for this type of project, I advice you to install the [TypeScript](https://github.com/Microsoft/TypeScript-Sublime-Plugin) plugin in order to work with typescript files, because Flow wont work on this kind of files). After choosing the project path and your `ionic` custom path (`ionic` is the default value used), you will have something like that view: 
+Create a new Ionic v2 project (for this type of project, I advice you to install the [TypeScript](https://github.com/Microsoft/TypeScript-Sublime-Plugin) plugin in order to work with typescript files, because Flow wont work on this kind of files). After choosing the project path and your `ionic` custom path (`ionic` is the default value used), you will have something like this view: 
 
 <p align="center">
   <img src="https://drive.google.com/uc?authuser=0&id=1eL9vv4vB5KrXRezOT88WIKxl0KGnI4vR&export=download" />
 </p>
 
-I'm choosing the `blank` template and the integration with Cordova, so I will get something like that:
+I'm choosing the `blank` template and the integration with Cordova, so I will get something like this:
 
 <p align="center">
   <img src="https://drive.google.com/uc?authuser=0&id=1KeY3-gDvkncCySxtO1A8zDO37t8h0Mpr&export=download" />
@@ -110,13 +110,13 @@ For example, by clicking the `"Run" > "Debug"` menu option and using the `"platf
   <img src="https://drive.google.com/uc?authuser=0&id=1cjoSv8424zNoaoorD6v0ZmENA4PCGsaS&export=download" />
 </p>
 
-then it will execute the command `ionic cordova run ios --debug --livereload --consolelogs --target="iPhone-6, 11.2"`, so we will get something like that:
+then it will execute the command `ionic cordova run ios --debug --livereload --consolelogs --target="iPhone-6, 11.2"`, so we will get something like this:
 
 <p align="center">
   <img src="https://drive.google.com/uc?authuser=0&id=1ymPwz0fjeCtB_jnQ2vb9xYy48YAGolP9&export=download" />
 </p>
 
-In that way you will be able to code and monitor in real-time and in the same view your ionic application:
+In this way you will be able to code and monitor in real-time and in the same view your ionic application:
 
 <p align="center">
   <img src="https://drive.google.com/uc?authuser=0&id=1Y0NS1eb8aFoxhdn75JLoGgZMPPpqld3Z&export=download" />
@@ -125,6 +125,6 @@ In that way you will be able to code and monitor in real-time and in the same vi
   <img src="https://drive.google.com/uc?authuser=0&id=1lHXQGN3CoV5-IHAoesEmkiJBjnpU2Lxf&export=download" />
 </p>
 
-That example is similar for Ionic v1 and Cordova projects.
+This example is similar for Ionic v1 and Cordova projects.
 
 </div>
