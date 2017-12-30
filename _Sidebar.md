@@ -1,6 +1,7 @@
 * [Home](/pichillilorenzo/JavaScriptEnhancements/wiki)
 * [Creating a JavaScript Project](/pichillilorenzo/JavaScriptEnhancements/wiki/Creating-a-JavaScript-Project)
   * [New menu options](/pichillilorenzo/JavaScriptEnhancements/wiki/New-menu-options)
+  * [Example Ionic v2 project](/pichillilorenzo/JavaScriptEnhancements/wiki/Example-Ionic-v2-project)
 * [Auto completions](/pichillilorenzo/JavaScriptEnhancements/wiki/Auto-completions)
 * [Errors and linting](/pichillilorenzo/JavaScriptEnhancements/wiki/Errors-and-linting)
 * [Global settings](/pichillilorenzo/JavaScriptEnhancements/wiki/Global-settings)
