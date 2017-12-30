@@ -13,4 +13,4 @@ You can change the global settings going to `Preferences > Package Settings > Ja
   "react_custom_path": "create-react-app"
 }
 ```
-`"enable_can_i_use_menu_option"` that option allows you to enable/disable the "Can I use?" feature. The other ones are your global custom paths used by your projects in absence of local custom paths per project. For angular v1 projects, the plugin uses Yeoman generator.
+`"enable_can_i_use_menu_option"` this option allows you to enable/disable the "Can I use?" feature. The other ones are your global custom paths used by your projects in absence of local custom paths per project. For angular v1 projects, the plugin uses Yeoman generator.
