@@ -14,3 +14,7 @@ Feature list:
   * Create Class from object literal
   * Sort array
   * Split string lines to variable
+
+In progress..
+
+</div>
