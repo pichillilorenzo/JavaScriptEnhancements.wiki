@@ -110,7 +110,7 @@ For example, by clicking the `"Run" > "Debug"` menu option and using the `"platf
   <img src="https://drive.google.com/uc?authuser=0&id=1cjoSv8424zNoaoorD6v0ZmENA4PCGsaS&export=download" />
 </p>
 
-then it will execute the command `ionic cordova run ios --debug --livereload --consolelogs`, so we will get something like that:
+then it will execute the command `ionic cordova run ios --debug --livereload --consolelogs --target="iPhone-6, 11.2"`, so we will get something like that:
 
 <p align="center">
   <img src="https://drive.google.com/uc?authuser=0&id=1ymPwz0fjeCtB_jnQ2vb9xYy48YAGolP9&export=download" />
