@@ -7,6 +7,20 @@
 * [Errors and linting](/pichillilorenzo/JavaScriptEnhancements/wiki/Errors-and-linting)
 * [Global settings](/pichillilorenzo/JavaScriptEnhancements/wiki/Global-settings)
 * [Project settings](/pichillilorenzo/JavaScriptEnhancements/wiki/Project-settings)
+* [Features](/pichillilorenzo/JavaScriptEnhancements/wiki/Features)
+  * On Hover Description
+  * Show Hint Parameters
+  * Flow Goto Definition
+  * Bookmarks
+  * Evaluate JavaScript
+  * Can I use?
+  * JSDoc
+  * Context menu options:
+    * Surround With
+    * Delete Surrounded
+    * Create Class from object literal
+    * Sort array
+    * Split string lines to variable
 * [How to use the terminal (TerminalView plugin)](/pichillilorenzo/JavaScriptEnhancements/wiki/How-to-use-the-terminal-(TerminalView-plugin))
 * [Feature request or enhancement](/pichillilorenzo/JavaScriptEnhancements/wiki/Feature-request-or-enhancement)
 * [Support](/pichillilorenzo/JavaScriptEnhancements/wiki/Support)
