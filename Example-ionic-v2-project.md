@@ -1,6 +1,6 @@
 <div align="justify">
 
-Create a new ionic v2 project (for this type of project, I advice you to install the [TypeScript](https://github.com/Microsoft/TypeScript-Sublime-Plugin) plugin in order to work with typescript files, because Flow wont work on this kind of files). After choosing the project path and your `ionic` custom path (`ionic` is the default value used), you will have something like that view: 
+Create a new Ionic v2 project (for this type of project, I advice you to install the [TypeScript](https://github.com/Microsoft/TypeScript-Sublime-Plugin) plugin in order to work with typescript files, because Flow wont work on this kind of files). After choosing the project path and your `ionic` custom path (`ionic` is the default value used), you will have something like that view: 
 
 <p align="center">
   <img src="https://drive.google.com/uc?authuser=0&id=1eL9vv4vB5KrXRezOT88WIKxl0KGnI4vR&export=download" />
@@ -113,9 +113,18 @@ For example, by clicking the `"Run" > "Debug"` menu option and using the `"platf
 then it will execute the command `ionic cordova run ios --debug --livereload --consolelogs`, so we will get something like that:
 
 <p align="center">
-  <img src="https://drive.google.com/uc?authuser=0&id=1cjoSv8424zNoaoorD6v0ZmENA4PCGsaS&export=download" />
+  <img src="https://drive.google.com/uc?authuser=0&id=1ymPwz0fjeCtB_jnQ2vb9xYy48YAGolP9&export=download" />
 </p>
 
-In that way you will be able to code and monitor in real-time and in the same view your ionic application.
+In that way you will be able to code and monitor in real-time and in the same view your ionic application:
+
+<p align="center">
+  <img src="https://drive.google.com/uc?authuser=0&id=1Y0NS1eb8aFoxhdn75JLoGgZMPPpqld3Z&export=download" />
+</p>
+<p align="center">
+  <img src="https://drive.google.com/uc?authuser=0&id=1lHXQGN3CoV5-IHAoesEmkiJBjnpU2Lxf&export=download" />
+</p>
+
+That example is similar for Ionic v1 and Cordova projects.
 
 </div>
