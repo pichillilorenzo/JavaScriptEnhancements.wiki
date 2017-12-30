@@ -6,3 +6,4 @@
 * [Errors and linting](/pichillilorenzo/JavaScriptEnhancements/wiki/Errors-and-linting)
 * [Global settings](/pichillilorenzo/JavaScriptEnhancements/wiki/Global-settings)
 * [Project settings](/pichillilorenzo/JavaScriptEnhancements/wiki/Project-settings)
+* [How to use the terminal (TerminalView plugin)](pichillilorenzo/JavaScriptEnhancements/wiki/How-to-use-the-terminal-(TerminalView-plugin))
