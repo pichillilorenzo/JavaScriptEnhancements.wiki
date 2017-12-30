@@ -1,4 +1,5 @@
 * [Home](/pichillilorenzo/JavaScriptEnhancements/wiki)
+* [Installation](/pichillilorenzo/JavaScriptEnhancements/wiki/Installation)
 * [Creating a JavaScript Project](/pichillilorenzo/JavaScriptEnhancements/wiki/Creating-a-JavaScript-Project)
   * [New menu options](/pichillilorenzo/JavaScriptEnhancements/wiki/New-menu-options)
   * [Example Ionic v2 project](/pichillilorenzo/JavaScriptEnhancements/wiki/Example-Ionic-v2-project)
