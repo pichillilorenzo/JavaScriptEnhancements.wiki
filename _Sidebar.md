@@ -7,3 +7,4 @@
 * [Global settings](/pichillilorenzo/JavaScriptEnhancements/wiki/Global-settings)
 * [Project settings](/pichillilorenzo/JavaScriptEnhancements/wiki/Project-settings)
 * [How to use the terminal (TerminalView plugin)](pichillilorenzo/JavaScriptEnhancements/wiki/How-to-use-the-terminal-(TerminalView-plugin))
+* [Feature request or enhancement](/pichillilorenzo/JavaScriptEnhancements/wiki/Feature-request-or-enhancement)
