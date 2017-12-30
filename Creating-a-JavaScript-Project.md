@@ -25,12 +25,12 @@ In our example, this is the resultant window.
 
 ## Creating a Cordova, Ionic, etc. project
 
-In this example we are going to see how create a type of a JavaScript project. So go to `Project > Create JavaScript Project` and then select `cordova`. After all the steps previously seen, it will appear a new Sublime Text view with a terminal opened. At the end of the creation process, the resultant view will be something like this:
+In order to create a Cordova, Ionic, etc. project, you must have installed its CLI in your system. To define custom path of your CLIs see [Global settings](/pichillilorenzo/JavaScriptEnhancements/wiki/Global-settings). In this example we are going to see how create a type of a JavaScript project. So go to `Project > Create JavaScript Project` and then select `cordova`. After all the steps previously seen, it will appear a new Sublime Text view with a terminal opened. At the end of the creation process, the resultant view will be something like this:
 
 <p align="center">
   <img src="https://drive.google.com/uc?authuser=0&id=1lmCUd0CuSsXKWLyKjiYvS1lb0V4ld0d0&export=download" />
 </p>
 
-Some other type of JavaScript projects could take more time to complete the creation process.
+Some other type of JavaScript projects could take more time to complete the creation process. For a complete example see [Example Ionic v2 project](/pichillilorenzo/JavaScriptEnhancements/wiki/Example-Ionic-v2-project).
 
 </div>
