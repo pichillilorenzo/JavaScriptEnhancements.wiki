@@ -11,7 +11,7 @@ After the creation process in your Sublime Text menu will appear new items under
 </p>
 
 **`Tools`** items:
-* **`Build Flow`**: it will compile your project code using [flow-remove-types](https://github.com/flowtype/flow-remove-types). It is based on the configuration setted in the `"build_flow"` key of the `project_settings.json` file, inside the `.je-project-settings` folder of the project. To be able to use this feature, you must specify the `"source_folder"` and `"destination_folder"`.
+* **`Flow`**: that contains `Build Flow` and `Add Flow definition`. `Build Flow` will compile your project code using [flow-remove-types](https://github.com/flowtype/flow-remove-types). It is based on the configuration setted in the `"build_flow"` key of the `project_settings.json` file, inside the `.je-project-settings` folder of the project. To be able to use this feature, you must specify the `"source_folder"` and `"destination_folder"`. `Add Flow definition` will ask you what definition it must search and install for your project.
 * **`Npm/Yarn Scripts`**: it will contain all the scripts available on the `package.json` file of your project. Clicking on an item will execute the corresponding script, opening a `Terminal` to show the process progress.
 
 <p align="center">
