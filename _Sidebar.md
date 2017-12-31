@@ -16,11 +16,10 @@
   * Evaluate JavaScript
   * Can I use?
   * JSDoc
-  * Context menu options:
-    * Surround With
-    * Delete Surrounded
-    * Create Class from object literal
-    * Sort array
-    * Split string lines to variable
+  * Surround With
+  * Delete Surrounded
+  * Create Class from object literal
+  * Sort array
+  * Split string lines to variable
 * [How to use the terminal (TerminalView plugin)](/pichillilorenzo/JavaScriptEnhancements/wiki/How-to-use-the-terminal-(TerminalView-plugin))
 * [Support](/pichillilorenzo/JavaScriptEnhancements/wiki/Support)
