@@ -5,7 +5,7 @@
   * [Example Ionic v2 project](/pichillilorenzo/JavaScriptEnhancements/wiki/Example-Ionic-v2-project)
 * [Auto completions](/pichillilorenzo/JavaScriptEnhancements/wiki/Auto-completions)
 * [Errors and linting](/pichillilorenzo/JavaScriptEnhancements/wiki/Errors-and-linting)
-* [Add new definitions with flow typed](/JavaScriptEnhancements/wiki/Add-new-definitions-with-flow-typed)
+* [Add new definitions with flow typed](/pichillilorenzo/JavaScriptEnhancements/wiki/Add-new-definitions-with-flow-typed)
 * [Global settings](/pichillilorenzo/JavaScriptEnhancements/wiki/Global-settings)
 * [Project settings](/pichillilorenzo/JavaScriptEnhancements/wiki/Project-settings)
 * [Features](/pichillilorenzo/JavaScriptEnhancements/wiki/Features)
