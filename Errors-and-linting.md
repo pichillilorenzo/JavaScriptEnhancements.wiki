@@ -14,7 +14,7 @@ Errors will be shown also at the bottom of the editor:
 
 If you want disable Flow type checking completely on your project, just go to the `project_settings.json` and set `"flow_checker_enabled": false`.
 
-To be able to apply the Flow type checking also in a file that is not an element of a project, you could activate the option in `Tools > JavaScript Enhancements > Flow > Use Flow checker on current view (Not used in project)`:
+To be able to apply the Flow type checking also in a file that is not an element of a project, you could activate the option in `Tools > JavaScript Enhancements > Use Flow checker on current view (Not used in project)`:
 
 <p align="center">
   <img src="https://drive.google.com/uc?authuser=0&id=1vu4zTSUnasP1FRCDW2YZCHhEzgkvJlvQ&export=download" />
