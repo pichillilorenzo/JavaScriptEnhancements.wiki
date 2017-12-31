@@ -15,6 +15,6 @@ Feature list:
   * Sort array
   * Split string lines to variable
 
-In progress..
+Description in progress..
 
 </div>
