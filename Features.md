@@ -5,6 +5,7 @@ Feature list:
 * [Show Hint Parameters](#show-hint-parameters)
 * [Flow Goto Definition](#flow-goto-definition)
 * [Bookmarks](#bookmarks)
+* Expand Abbreviation
 * Evaluate JavaScript
 * Can I use?
 * JSDoc
