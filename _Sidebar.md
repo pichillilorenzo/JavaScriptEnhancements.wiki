@@ -10,10 +10,10 @@
 * [Global settings](/pichillilorenzo/JavaScriptEnhancements/wiki/Global-settings)
 * [Project settings](/pichillilorenzo/JavaScriptEnhancements/wiki/Project-settings)
 * [Features](/pichillilorenzo/JavaScriptEnhancements/wiki/Features)
-  * On Hover Description
-  * Show Hint Parameters
-  * Flow Goto Definition
-  * Bookmarks
+  * [On Hover Description](/pichillilorenzo/JavaScriptEnhancements/wiki/Features#on-hover-description)
+  * [Show Hint Parameters](/pichillilorenzo/JavaScriptEnhancements/wiki/Features#show-hint-parameters)
+  * [Flow Goto Definition](/pichillilorenzo/JavaScriptEnhancements/wiki/Features#flow-goto-definition)
+  * [Bookmarks](/pichillilorenzo/JavaScriptEnhancements/wiki/Features#bookmarks)
   * Evaluate JavaScript
   * Can I use?
   * JSDoc
