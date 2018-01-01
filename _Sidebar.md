@@ -14,6 +14,7 @@
   * [Show Hint Parameters](/pichillilorenzo/JavaScriptEnhancements/wiki/Features#show-hint-parameters)
   * [Flow Goto Definition](/pichillilorenzo/JavaScriptEnhancements/wiki/Features#flow-goto-definition)
   * [Bookmarks](/pichillilorenzo/JavaScriptEnhancements/wiki/Features#bookmarks)
+  * Expand Abbreviation
   * Evaluate JavaScript
   * Can I use?
   * JSDoc
