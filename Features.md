@@ -1,10 +1,10 @@
 <div align="justify">
 
 Feature list:
-* [On Hover Description](/pichillilorenzo/JavaScriptEnhancements/wiki/Features#on-hover-description)
-* [Show Hint Parameters](/pichillilorenzo/JavaScriptEnhancements/wiki/Features#show-hint-parameters)
-* [Flow Goto Definition](/pichillilorenzo/JavaScriptEnhancements/wiki/Features#flow-goto-definition)
-* [Bookmarks](/pichillilorenzo/JavaScriptEnhancements/wiki/Features#bookmarks)
+* [On Hover Description](#on-hover-description)
+* [Show Hint Parameters](#show-hint-parameters)
+* [Flow Goto Definition](#flow-goto-definition)
+* [Bookmarks](#bookmarks)
 * Evaluate JavaScript
 * Can I use?
 * JSDoc
