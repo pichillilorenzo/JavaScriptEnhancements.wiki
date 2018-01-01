@@ -1,10 +1,12 @@
 <div align="justify">
 
-Type checking is done by Flow. To permit Flow to type check your files in the project, you must add the `// @flow` comment (see how it works: [Flow - Docs](https://flow.org/en/docs/)). To see what is the error, go with the cursor to the editor gutter, near the white dot. It will appear a red box with the error, like this:
+Type checking is done by Flow. To permit Flow to type check your files in the project, you must add the `// @flow` comment (see how it works: [Flow - Docs](https://flow.org/en/docs/)). To see what is the error, go with the cursor over the text. It will appear a red box with the error, like this:
 
 <p align="center">
   <img src="https://drive.google.com/uc?authuser=0&id=1r8IDItL03tPFwCCsTIdW54rRpascnHAF&export=download" />
 </p>
+
+You could also copy to clipboard the error.
 
 Errors will be shown also at the bottom of the editor:
 
