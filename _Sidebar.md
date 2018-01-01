@@ -6,7 +6,7 @@
 * [Using it with an existing project](/pichillilorenzo/JavaScriptEnhancements/wiki/Using-it-with-an-existing-project)
 * [Auto completions](/pichillilorenzo/JavaScriptEnhancements/wiki/Auto-completions)
 * [Errors and linting](/pichillilorenzo/JavaScriptEnhancements/wiki/Errors-and-linting)
-* [Add new definitions with flow typed](/pichillilorenzo/JavaScriptEnhancements/wiki/Add-new-definitions-with-flow-typed)
+* [Adding new definitions with flow typed](/pichillilorenzo/JavaScriptEnhancements/wiki/Adding-new-definitions-with-flow-typed)
 * [Global settings](/pichillilorenzo/JavaScriptEnhancements/wiki/Global-settings)
 * [Project settings](/pichillilorenzo/JavaScriptEnhancements/wiki/Project-settings)
 * [Features](/pichillilorenzo/JavaScriptEnhancements/wiki/Features)
