@@ -222,6 +222,7 @@ class Person {
   set name(name) {
     this.name = name;
   }
+
 }
 ```
 
@@ -262,7 +263,7 @@ multiple lines
 After clicking on `Split string lines to variable` you will see:
 
 ```javascript
-var str = ""
+let str = ""
 str += 'This is'
 str += 'a string with'
 str += 'multiple lines'
