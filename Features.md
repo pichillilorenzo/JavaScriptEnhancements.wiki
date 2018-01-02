@@ -5,8 +5,8 @@ Feature list:
 * [Show Hint Parameters](#show-hint-parameters)
 * [Flow Goto Definition](#flow-goto-definition)
 * [Bookmarks Project](#bookmarks-project)
-* Expand Abbreviation
-* Evaluate JavaScript
+* [Expand Abbreviation](#expand-abbreviation)
+* [Evaluate JavaScript](#evaluate-javascript)
 * Can I use?
 * JSDoc
 * Surround With
@@ -58,6 +58,20 @@ Using Command Palette:
 <p align="center">
   <img src="https://drive.google.com/uc?authuser=0&id=1THG9F2V7XmdjFcfvbNzeaZayWGiw-brL&export=download" />
 </p>
+
+## Expand Abbreviation
+
+This feature is similar (but much simpler) to the Emmet plugin - "Expand Abbreviation" feature. If you want repeat n-times a line of code, select the code with something like `*5` (repeat 5 times) at the end of the selection and then you will have this:
+
+<p align="center">
+  <img src="https://drive.google.com/uc?authuser=0&id=1NlDqecOyNO4XEkEZELLSOWwLJ1x6C4KC&export=download" />
+</p>
+
+<p align="center">
+  <img src="https://drive.google.com/uc?authuser=0&id=1zKHNbDx9qsRvHwDv7QqqWnT5XDAjIcWk&export=download" />
+</p>
+
+## Evaluate JavaScript
 
 Description in progress..
 
