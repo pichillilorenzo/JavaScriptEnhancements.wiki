@@ -14,8 +14,8 @@
   * [Show Hint Parameters](/pichillilorenzo/JavaScriptEnhancements/wiki/Features#show-hint-parameters)
   * [Flow Goto Definition](/pichillilorenzo/JavaScriptEnhancements/wiki/Features#flow-goto-definition)
   * [Bookmarks Project](/pichillilorenzo/JavaScriptEnhancements/wiki/Features#bookmarks-project)
-  * Expand Abbreviation
-  * Evaluate JavaScript
+  * [Expand Abbreviation](/pichillilorenzo/JavaScriptEnhancements/wiki/Features#expand-abbreviation)
+  * [Evaluate JavaScript](/pichillilorenzo/JavaScriptEnhancements/wiki/Features#evaluate-javascript)
   * Can I use?
   * JSDoc
   * Surround With
