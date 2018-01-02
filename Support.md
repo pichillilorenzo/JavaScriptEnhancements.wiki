@@ -2,6 +2,10 @@
 
 Email me for any questions or doubts about this project on: [pichillilorenzo@gmail.com](mailto:pichillilorenzo@gmail.com)
 
+### Issue
+
+For any problems, open an issue with the Sublime Text console logs please!
+
 ### Feature request/enhancement
 
 For feature requests or them enhancement, please open an issue with the corresponding label.
