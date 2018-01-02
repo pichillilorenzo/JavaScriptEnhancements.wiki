@@ -4,7 +4,7 @@ Feature list:
 * [On Hover Description](#on-hover-description)
 * [Show Hint Parameters](#show-hint-parameters)
 * [Flow Goto Definition](#flow-goto-definition)
-* [Bookmarks](#bookmarks)
+* [Bookmarks Project](#bookmarks-project)
 * Expand Abbreviation
 * Evaluate JavaScript
 * Can I use?
@@ -37,8 +37,27 @@ You could also use the Context Menu and click on `Show Hint Parameters` or you c
 
 If you want know where is the definition of a certain function, class, etc. just go with the cursor on it and use the menu option `Flow Goto Definition` in Context Menu. You could find it under `Tools > JavaScript Enhancements > Flow Goto Definition`.
 
-## Bookmarks
+## Bookmarks Project
 
+They differs from normal bookmark of Sublime Text. In fact you could set and save your bookmarks per project, in order also to search a bookmark in the whole project or only in the current view:
+
+<p align="center">
+  <img src="https://drive.google.com/uc?authuser=0&id=1QBC3hW-aUtv_bikKyt2-KhGbQ2tr9jTb&export=download" />
+</p>
+
+<p align="center">
+  <img src="https://drive.google.com/uc?authuser=0&id=1izp_ZVG6n34GIcE0gQpB_Atj-PHKU4IV&export=download" />
+</p>
+
+Using Command Palette:
+
+<p align="center">
+  <img src="https://drive.google.com/uc?authuser=0&id=1NpewSINixcrygL0GgqaGiJ1a9K7uILll&export=download" />
+</p>
+
+<p align="center">
+  <img src="https://drive.google.com/uc?authuser=0&id=1THG9F2V7XmdjFcfvbNzeaZayWGiw-brL&export=download" />
+</p>
 
 Description in progress..
 
