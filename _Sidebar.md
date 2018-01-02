@@ -19,9 +19,9 @@
   * [Can I use?](/pichillilorenzo/JavaScriptEnhancements/wiki/Features#can-i-use)
   * [JSDoc](/pichillilorenzo/JavaScriptEnhancements/wiki/Features#jsdoc)
   * [Surround With](/pichillilorenzo/JavaScriptEnhancements/wiki/Features#surround-with)
-  * Delete Surrounded
-  * Create Class from object literal
-  * Sort array
-  * Split string lines to variable
+  * [Delete Surrounded](/pichillilorenzo/JavaScriptEnhancements/wiki/Features#delete-surrounded)
+  * [Create Class from object literal](/pichillilorenzo/JavaScriptEnhancements/wiki/Features#create-class-from-object-literal)
+  * [Sort array](/pichillilorenzo/JavaScriptEnhancements/wiki/Features#sort-array)
+  * [Split string lines to variable](/pichillilorenzo/JavaScriptEnhancements/wiki/Features#split-string-lines-to-variable)
 * [How to use the terminal (TerminalView plugin)](/pichillilorenzo/JavaScriptEnhancements/wiki/How-to-use-the-terminal-(TerminalView-plugin))
 * [Support](/pichillilorenzo/JavaScriptEnhancements/wiki/Support)
