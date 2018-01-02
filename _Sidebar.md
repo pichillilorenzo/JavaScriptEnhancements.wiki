@@ -13,7 +13,7 @@
   * [On Hover Description](/pichillilorenzo/JavaScriptEnhancements/wiki/Features#on-hover-description)
   * [Show Hint Parameters](/pichillilorenzo/JavaScriptEnhancements/wiki/Features#show-hint-parameters)
   * [Flow Goto Definition](/pichillilorenzo/JavaScriptEnhancements/wiki/Features#flow-goto-definition)
-  * [Bookmarks](/pichillilorenzo/JavaScriptEnhancements/wiki/Features#bookmarks)
+  * [Bookmarks Project](/pichillilorenzo/JavaScriptEnhancements/wiki/Features#bookmarks-project)
   * Expand Abbreviation
   * Evaluate JavaScript
   * Can I use?
