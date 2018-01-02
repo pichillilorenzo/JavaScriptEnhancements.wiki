@@ -18,7 +18,7 @@
   * [Evaluate JavaScript](/pichillilorenzo/JavaScriptEnhancements/wiki/Features#evaluate-javascript)
   * [Can I use?](/pichillilorenzo/JavaScriptEnhancements/wiki/Features#can-i-use)
   * [JSDoc](/pichillilorenzo/JavaScriptEnhancements/wiki/Features#jsdoc)
-  * Surround With
+  * [Surround With](/pichillilorenzo/JavaScriptEnhancements/wiki/Features#surround-with)
   * Delete Surrounded
   * Create Class from object literal
   * Sort array
