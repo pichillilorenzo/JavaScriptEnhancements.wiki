@@ -9,7 +9,7 @@ Feature list:
 * [Evaluate JavaScript](#evaluate-javascript)
 * [Can I use?](#can-i-use)
 * [JSDoc](#jsdoc)
-* Surround With
+* [Surround With](#surround-with)
 * Delete Surrounded
 * Create Class from object literal
 * Sort array
@@ -124,6 +124,25 @@ Furthermore you could find the complete list under `Tools > JavaScript Enhanceme
 </p>
 
 ## JSDoc
+
+This feature uses https://github.com/jsdoc3/jsdoc to generate API documentation. You could find it under `Tools > JavaScript Enhancements > JSDoc`. There are 2 options:
+
+* Generate Documentation: uses the jsdoc command line to generate documentation.
+* Add a jsdoc configuration file: it will add a conf.json file with default values to the current project folder.
+
+This feature could be used only inside a project.
+
+To define the path of your custom configuration file, you could do it in the `project_settings.json` (inside the `.je-project-settings` folder) and then change the value for:
+```json
+  "jsdoc": {
+    "conf_file": ""
+  }
+```
+The path could be absolute or relative to the path project (without considering the `.je-project-settings` folder!!!).
+
+How to use JSDoc: [usejsdoc.org](http://usejsdoc.org/)
+
+## Surround With
 
 Description in progress..
 
