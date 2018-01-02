@@ -10,10 +10,10 @@ Feature list:
 * [Can I use?](#can-i-use)
 * [JSDoc](#jsdoc)
 * [Surround With](#surround-with)
-* Delete Surrounded
-* Create Class from object literal
-* Sort array
-* Split string lines to variable
+* [Delete Surrounded](#delete-surrounded)
+* [Create Class from object literal](#create-class-from-object-literal)
+* [Sort array](#sort-array)
+* [Split string lines to variable](#split-string-lines-to-variable)
 
 ## On Hover Description
 
@@ -143,6 +143,129 @@ The path could be absolute or relative to the path project (without considering 
 How to use JSDoc: [usejsdoc.org](http://usejsdoc.org/)
 
 ## Surround With
+
+This is a feature that you could find in the Context Menu. To enable this option, you must select the text you want surround. You can surround code with:
+
+* if statement
+* if else statement (this works only if you selected 2 regions, see example)
+* while statement
+* do while statement
+* for statement
+* try catch statement
+* try catch finally statement
+
+These options work also on multiple selections at once.
+
+## Delete Surrounded
+
+This is a feature that you could find in the Context Menu. Options are:
+
+* Strip quoted string
+
+These options work also on multiple selections at once.
+
+## Create Class from object literal
+
+This is a feature that you could find in the Context Menu. This option create a JavaScript Class from an object literal (Constructor with all setter and getter for each field). You could set default values or use the string `"required"` to say that a field hasn't a default value.
+
+To work properly, you must declare a variable and assign an object literal to it, like this example:
+
+```javascript
+var Person = {
+  name: "required",
+  surname: "required",
+  email: "",
+  age: 18
+}
+```
+
+Then put the cursor inside the object literal and then open the Context Menu. Clicking on `Create Class from object literal` it will produce:
+
+```javascript
+class Person {
+
+  constructor (surname, email="", age=18, name) {
+    this.surname = surname;
+    this.email = email;
+    this.age = age;
+    this.name = name;
+  }
+
+  get surname() {
+    return this.surname;
+  }
+
+  set surname(surname) {
+    this.surname = surname;
+  }
+
+  get email() {
+    return this.email;
+  }
+
+  set email(email) {
+    this.email = email;
+  }
+
+  get age() {
+    return this.age;
+  }
+
+  set age(age) {
+    this.age = age;
+  }
+
+  get name() {
+    return this.name;
+  }
+
+  set name(name) {
+    this.name = name;
+  }
+}
+```
+
+## Sort array
+
+This is a feature that you could find in the Context Menu. Just put the cursor between brackets and it will appear a menu with these options:
+
+* Sort array ASC ( compare function: function(x,y){return x-y;} )
+* Sort array DESC ( compare function: function(x,y){return y-x;} )
+* Sort array alphabetically ASC
+* Sort array alphabetically DESC
+
+These options work also on multiple selections at once. Example:
+
+```javascript
+let foo = [1,50,3,76,9,0]
+```
+
+After clicking on `Sort array ASC` you will see:
+
+```javascript
+let foo = [ 0, 1, 3, 9, 50, 76 ]
+```
+
+## Split string lines to variable
+
+This is a feature that you could find in the Context Menu. Just put the cursor between a string with multiple lines and this option will appear in the context menu. It will split the string and, for each line, it will be concatenated to a variable named `str`.
+
+This option works also on multiple selections at once. Example:
+
+```javascript
+`This is
+a string with
+multiple lines
+`
+```
+
+After clicking on `Sort array ASC` you will see:
+```javascript
+var str = ""
+str += 'This is'
+str += 'a string with'
+str += 'multiple lines'
+```
 
 Description in progress..
 
