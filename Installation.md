@@ -12,7 +12,9 @@ Manually:
 
 If the plugin gives to you message errors like `Error during installation: "node.js" seems not installed on your system...` but instead you have installed node.js and npm (for example using [nvm](https://github.com/creationix/nvm)), then you could try to set your custom path in the [Global settings](https://github.com/pichillilorenzo/JavaScriptEnhancements/wiki/Global-settings) of the plugin and then restart Sublime Text.
 
-If this not works too, then you could try to add the custom path that contains binaries of node.js and npm in the **`PATH`** key-value on the same JavaScript Enhancements settings file. This variable will be **concatenated** to the **$PATH** environment variable, so you could use the same syntax in it. After that you need to restart Sublime Text. Example of a global setting for `Linux` that uses `nvm`:
+If this not works too, then you could try to add the custom path that contains binaries of node.js and npm in the **`PATH`** key-value on the same JavaScript Enhancements settings file. This variable will be **concatenated** to the **$PATH** environment variable, so you could use the same syntax in it. After that you need to restart Sublime Text. 
+
+Example of global settings for `Linux` that uses `nvm`:
 
 ```
 {
@@ -27,5 +29,19 @@ If this not works too, then you could try to add the custom path that contains b
 ```
 
 **REMEMBER** to add `:` at the begin of the `PATH` value!! Like I already said, it uses the same syntax for the $PATH environment variable.
+
+Example of global settings for `Mac OS X` that uses `nvm` (in my case the `PATH` variable is not setted and it works fine):
+
+```
+{
+  // ...
+
+  "PATH": "",
+  "node_js_custom_path": "/Users/lorenzo/.nvm/versions/node/v8.8.1/bin/node",
+  "npm_custom_path": "/Users/lorenzo/.nvm/versions/node/v8.8.1/bin/npm",
+
+  // ...
+}
+```
 
 </div>
