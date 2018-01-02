@@ -7,8 +7,8 @@ Feature list:
 * [Bookmarks Project](#bookmarks-project)
 * [Expand Abbreviation](#expand-abbreviation)
 * [Evaluate JavaScript](#evaluate-javascript)
-* Can I use?
-* JSDoc
+* [Can I use?](#can-i-use)
+* [JSDoc](#jsdoc)
 * Surround With
 * Delete Surrounded
 * Create Class from object literal
@@ -72,6 +72,58 @@ This feature is similar (but much simpler) to the Emmet plugin - "Expand Abbrevi
 </p>
 
 ## Evaluate JavaScript
+
+With this feature, you could evaluate your javascript code inline using `--eval` or `--print` flag for node.js. Select the rows that you want to evaluate and then:
+
+<p align="center">
+  <img src="https://drive.google.com/uc?authuser=0&id=1wH9GOZDTTlNv5y5LJ3Kh_syBMCsSNlAY&export=download" />
+</p>
+
+<p align="center">
+  <img src="https://drive.google.com/uc?authuser=0&id=1DxnxpN-X0F9ZNoFVF_NiM_a1_x1fHSp-&export=download" />
+</p>
+
+You could use also this feature directly in the current line with the corresponding menu option.
+
+## Can I use?
+
+This feature uses "can i use" json data from [caniuse](https://github.com/Fyrd/caniuse) repo, that contains raw data from the [caniuse.com](http://caniuse.com) support tables.
+
+You can use this feature in HTML, CSS and JavaScript context!
+
+Just put the cursor on the word you want to check, then open the Context Menu and click on "Can I use?" option. It will appear an input panel with all items that have a name matching with the word:
+
+<p align="center">
+  <img src="https://drive.google.com/uc?authuser=0&id=1jUtBph_MR_jB4P2aVg7g1MCZQB_n9oBQ&export=download" />
+</p>
+
+<p align="center">
+  <img src="https://drive.google.com/uc?authuser=0&id=1S1ZGaFAkT4X2ylri1I0kB9UOyOPGMC04&export=download" />
+</p>
+
+You could use also the default key binding: `ctrl+alt+w`.
+
+After selecting an item from the list, it will appear a popup with all information about it:
+
+<p align="center">
+  <img src="https://drive.google.com/uc?authuser=0&id=1gT4IDMJ-D9-cfzPe9ytq1davrU8oZbyT&export=download" />
+</p>
+
+<p align="center">
+  <img src="https://drive.google.com/uc?authuser=0&id=1EsUVySjYsO5zmD-CdEtZrMSDb-lUd57c&export=download" />
+</p>
+
+Furthermore you could find the complete list under `Tools > JavaScript Enhancements > Search on "Can I use" list`:
+
+<p align="center">
+  <img src="https://drive.google.com/uc?authuser=0&id=1mJSzq5kkpwDnjKkKZSl2mTSwCLZFafIL&export=download" />
+</p>
+
+<p align="center">
+  <img src="https://drive.google.com/uc?authuser=0&id=1nfonvT0r_yv1fbDtn4Q5JSWoj1l_fgxy&export=download" />
+</p>
+
+## JSDoc
 
 Description in progress..
 
