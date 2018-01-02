@@ -259,14 +259,13 @@ multiple lines
 `
 ```
 
-After clicking on `Sort array ASC` you will see:
+After clicking on `Split string lines to variable` you will see:
+
 ```javascript
 var str = ""
 str += 'This is'
 str += 'a string with'
 str += 'multiple lines'
 ```
-
-Description in progress..
 
 </div>
