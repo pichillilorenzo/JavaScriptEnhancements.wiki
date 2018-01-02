@@ -16,8 +16,8 @@
   * [Bookmarks Project](/pichillilorenzo/JavaScriptEnhancements/wiki/Features#bookmarks-project)
   * [Expand Abbreviation](/pichillilorenzo/JavaScriptEnhancements/wiki/Features#expand-abbreviation)
   * [Evaluate JavaScript](/pichillilorenzo/JavaScriptEnhancements/wiki/Features#evaluate-javascript)
-  * Can I use?
-  * JSDoc
+  * [Can I use?](/pichillilorenzo/JavaScriptEnhancements/wiki/Features#can-i-use)
+  * [JSDoc](/pichillilorenzo/JavaScriptEnhancements/wiki/Features#jsdoc)
   * Surround With
   * Delete Surrounded
   * Create Class from object literal
