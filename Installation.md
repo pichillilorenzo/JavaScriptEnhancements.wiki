@@ -7,7 +7,7 @@ With [Package Control](https://packagecontrol.io/):
 Manually:
 
 1. Download [latest release](https://github.com/pichillilorenzo/JavaScriptEnhancements/releases) and unzip it into your **Packages folder** (go to `Preferences > Browse Packages...` menu item to open this folder)
-2. Rename the folder with `JavaScript Enhancements` name.
+2. Rename the folder with `JavaScript Enhancements` name (**THIS STEP IS IMPORTANT**).
 
 ## Fixing node.js and npm custom path
 
