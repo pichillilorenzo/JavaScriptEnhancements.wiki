@@ -9,6 +9,10 @@ This is a **[Sublime Text 3](https://www.sublimetext.com/) plugin** that helps y
 - Linux (64-bit)
 - Mac OS X 
 
+### For Windows users
+
+For Windows support I will create a **degraded** mode without the use of **[TerminalView](https://github.com/Wramberg/TerminalView)** plugin these days, so **WATCH** the repository. Unfortunately the TerminalView plugin supports only **Linux-based OS** 😞 . Has someone any advice or idea about that? Is there something similar to the TerminalView plugin for Windows?? Thanks!
+
 ## Dependencies
 
 In order to work properly, this plugin has some dependencies:
