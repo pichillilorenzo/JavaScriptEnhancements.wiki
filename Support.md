@@ -2,7 +2,7 @@
 
 Email me for any questions or doubts about this project on: [pichillilorenzo@gmail.com](mailto:pichillilorenzo@gmail.com)
 
-### Issue
+### Issues
 
 For any problems, open an issue with the Sublime Text console logs please!
 
