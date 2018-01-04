@@ -16,4 +16,20 @@ You can change the global settings going to `Preferences > Package Settings > Ja
   "yeoman_custom_path": "yo"
 }
 ```
-`"enable_can_i_use_menu_option"` this option allows you to enable/disable the "Can I use?" feature. The other ones are your global custom paths used by your projects in absence of local custom paths per project. For angular v1 projects, the plugin uses Yeoman generator.
+`"enable_can_i_use_menu_option"` this option allows you to enable/disable the "Can I use?" feature. 
+
+`"PATH"` value will be **appended** to the **$PATH** environment variable in order to allow this plugin to use/recognize some custom paths that could not be visible to it (example [Fixing nodejs and npm custom path](https://github.com/pichillilorenzo/JavaScriptEnhancements/wiki/Installation#fixing-nodejs-and-npm-custom-path)). **Remember** to use the same syntax for the $PATH environment variable, so you need to start with `:` symbol of your path! Example:
+
+```
+{
+  // ...
+
+  "PATH": ":/home/lorenzo/.nvm/versions/node/v9.2.0/bin",
+  "node_js_custom_path": "node",
+  "npm_custom_path": "npm",
+
+  // ...
+}
+```
+
+The other ones are your global custom paths used by your projects in absence of local custom paths per project. For angular v1 projects, this plugin uses [generator-angular](https://github.com/yeoman/generator-angular) Yeoman generator.
