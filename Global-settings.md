@@ -2,6 +2,7 @@ You can change the global settings going to `Preferences > Package Settings > Ja
 ```json
 {
   "enable_can_i_use_menu_option": true,
+  "PATH": "",
   "node_js_custom_path": "node",
   "npm_custom_path": "npm",
   "yarn_custom_path": "yarn",
