@@ -4,6 +4,10 @@ Welcome to the JavaScriptEnhancements wiki!
 
 This is a **[Sublime Text 3](https://www.sublimetext.com/) plugin** that helps you to create, develop and manage JavaScript projects.
 
+[![Gitter](https://img.shields.io/gitter/room/nwjs/nw.js.svg)](https://gitter.im/JavaScriptEnhancements/Lobby)
+[![Donate to this project using Open Collective](https://img.shields.io/badge/open%20collective-donate-yellow.svg)](https://opencollective.com/javascriptenhancements/donate)
+[![Donate to this project using Paypal](https://img.shields.io/badge/paypal-donate-yellow.svg)](https://www.paypal.me/LorenzoPichilli)
+
 ## OS supported now
 
 - Linux (64-bit)
