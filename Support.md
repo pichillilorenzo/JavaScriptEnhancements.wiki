@@ -4,11 +4,11 @@ Email me for any questions or doubts about this project on: [pichillilorenzo@gma
 
 ### Issues
 
-For any problems, open an issue with the Sublime Text console logs please!
+For any problems, open an issue with the Sublime Text console logs please! [![Gitter](https://img.shields.io/gitter/room/nwjs/nw.js.svg)](https://gitter.im/JavaScriptEnhancements/Lobby)
 
 ### Feature request/enhancement
 
-For feature requests or them enhancement, please open an issue with the corresponding label.
+For feature requests/enhancement, please open an issue. [![Gitter](https://img.shields.io/gitter/room/nwjs/nw.js.svg)](https://gitter.im/JavaScriptEnhancements/Features)
 
 ### Donation
 
