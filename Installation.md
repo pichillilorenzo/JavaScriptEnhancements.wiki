@@ -1,6 +1,6 @@
 <div align="justify">
 
-With [Package Control](https://packagecontrol.io/):
+With [Package Control](https://packagecontrol.io/) (**NOT PUBLISHED YET**):
 
 - Run “Package Control: Install Package” command or click to the `Preferences > Package Control` menu item, find and install `JavaScript Enhancements` plugin.
 
