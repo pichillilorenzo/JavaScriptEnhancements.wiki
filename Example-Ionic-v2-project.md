@@ -6,6 +6,8 @@ Create a new Ionic v2 project (for this type of project, I advice you to install
   <img src="https://drive.google.com/uc?authuser=0&id=1eL9vv4vB5KrXRezOT88WIKxl0KGnI4vR&export=download" />
 </p>
 
+**Note for Windows**: When you will create these kind of projects, you will see the **Windows Command Line** showing up. Don't close it until it finishes the creation process for your project.
+
 I'm choosing the `blank` template and the integration with Cordova, so I will get something like this:
 
 <p align="center">
@@ -115,6 +117,8 @@ then it will execute the command `ionic cordova run ios --debug --livereload --c
 <p align="center">
   <img src="https://drive.google.com/uc?authuser=0&id=1ymPwz0fjeCtB_jnQ2vb9xYy48YAGolP9&export=download" />
 </p>
+
+**Note for Windows**: the plugin will open the **Windows Command Line** with the command (and its arguments) that need to be executed.
 
 In this way you will be able to code and monitor in real-time and in the same view your ionic application:
 
