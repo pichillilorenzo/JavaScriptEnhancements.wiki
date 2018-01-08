@@ -29,7 +29,7 @@ Example of global settings for `Linux` that uses `nvm`:
 }
 ```
 
-**REMEMBER** to add `:` at the begin of the `PATH` value!! Like I already said, it uses the same syntax for the $PATH environment variable.
+For _Linux-based OS_ **REMEMBER** to add `:` (for _Windows OS_ **REMEMBER** to add `;`) at the begin of the `PATH` value!! Like I already said, it uses the same syntax for the $PATH environment variable.
 
 Example of global settings for `Mac OS X` that uses `nvm` (in my case the `PATH` variable is not setted and it works fine):
 
