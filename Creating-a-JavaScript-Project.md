@@ -33,4 +33,7 @@ In order to create a Cordova, Ionic, etc. project, you must have installed its C
 
 Some other type of JavaScript projects could take more time to complete the creation process. For a complete example see [Example Ionic v2 project](/pichillilorenzo/JavaScriptEnhancements/wiki/Example-Ionic-v2-project).
 
+**Note for Windows**: When you will create these kind of projects, you will see the **Windows Command Line** showing up. Don't close it until it finishes the creation process for your project.
+
+
 </div>
