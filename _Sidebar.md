@@ -14,6 +14,7 @@
   * [Show Hint Parameters](/pichillilorenzo/JavaScriptEnhancements/wiki/Features#show-hint-parameters)
   * [Flow Goto Definition](/pichillilorenzo/JavaScriptEnhancements/wiki/Features#flow-goto-definition)
   * [Bookmarks Project](/pichillilorenzo/JavaScriptEnhancements/wiki/Features#bookmarks-project)
+  * [Sort `import`](/pichillilorenzo/JavaScriptEnhancements/wiki/Features#sort-import)
   * [Expand Abbreviation](/pichillilorenzo/JavaScriptEnhancements/wiki/Features#expand-abbreviation)
   * [Evaluate JavaScript](/pichillilorenzo/JavaScriptEnhancements/wiki/Features#evaluate-javascript)
   * [Can I use?](/pichillilorenzo/JavaScriptEnhancements/wiki/Features#can-i-use)
