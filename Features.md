@@ -5,6 +5,7 @@ Feature list:
 * [Show Hint Parameters](#show-hint-parameters)
 * [Flow Goto Definition](#flow-goto-definition)
 * [Bookmarks Project](#bookmarks-project)
+* [Sort `import`](#sort-import)
 * [Expand Abbreviation](#expand-abbreviation)
 * [Evaluate JavaScript](#evaluate-javascript)
 * [Can I use?](#can-i-use)
@@ -59,6 +60,7 @@ Using Command Palette:
   <img src="https://drive.google.com/uc?authuser=0&id=1THG9F2V7XmdjFcfvbNzeaZayWGiw-brL&export=download" />
 </p>
 
+## Expand Abbreviation
 ## Expand Abbreviation
 
 This feature is similar (but much simpler) to the Emmet plugin - "Expand Abbreviation" feature. If you want repeat n-times a line of code, select the code with something like `*5` (repeat 5 times) at the end of the selection and then you will have this:
