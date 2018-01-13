@@ -60,7 +60,19 @@ Using Command Palette:
   <img src="https://drive.google.com/uc?authuser=0&id=1THG9F2V7XmdjFcfvbNzeaZayWGiw-brL&export=download" />
 </p>
 
-## Expand Abbreviation
+## Sort `import`
+With this feature you could sort alphabetically all of your `import` inside a file:
+
+<p align="center">
+  <img src="https://drive.google.com/uc?authuser=0&id=14ibzTqKulxC7dH5JaAbhV_wZm4Sm1lif&export=download" />
+</p>
+<p align="center">
+  <img src="https://drive.google.com/uc?authuser=0&id=1l4tp3q14JRKim9vq4mputNWkuQpgs7Ov&export=download" />
+</p>
+<p align="center">
+  <img src="https://drive.google.com/uc?authuser=0&id=1E-MU_FebX0CWO5QbgMhoLIRJJCviSagI&export=download" />
+</p>
+
 ## Expand Abbreviation
 
 This feature is similar (but much simpler) to the Emmet plugin - "Expand Abbreviation" feature. If you want repeat n-times a line of code, select the code with something like `*5` (repeat 5 times) at the end of the selection and then you will have this:
