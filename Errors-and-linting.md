@@ -5,6 +5,9 @@ Type checking is done by Flow. To permit Flow to type check your files in the pr
 <p align="center">
   <img src="https://drive.google.com/uc?authuser=0&id=1r8IDItL03tPFwCCsTIdW54rRpascnHAF&export=download" />
 </p>
+<p align="center">
+  <img src="https://drive.google.com/uc?authuser=0&id=1hjtcvuMNZe7NP3_nE10X_6qEEbLvl-AA&export=download" />
+</p>
 
 You could also copy to clipboard the error.
 
