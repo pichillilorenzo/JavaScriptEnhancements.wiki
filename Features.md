@@ -147,12 +147,15 @@ How to use JSDoc: [usejsdoc.org](http://usejsdoc.org/)
 This is a feature that you could find in the Context Menu. To enable this option, you must select the text you want surround. You can surround code with:
 
 * if statement
-* if else statement (this works only if you selected 2 regions, see example)
+* if else statement (this works only if you select 2 regions)
 * while statement
 * do while statement
 * for statement
 * try catch statement
+* try finally statement
 * try catch finally statement
+* block {}
+* function
 
 These options work also on multiple selections at once.
 
