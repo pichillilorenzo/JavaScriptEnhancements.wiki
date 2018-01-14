@@ -3,6 +3,7 @@
 Feature list:
 * [On Hover Description](#on-hover-description)
 * [Show Hint Parameters](#show-hint-parameters)
+* [Unused Variables](#unused-variables)
 * [Flow Goto Definition](#flow-goto-definition)
 * [Bookmarks Project](#bookmarks-project)
 * [Sort `import`](#sort-import)
@@ -34,6 +35,14 @@ If you want know the parameters of a function, just use the default key binding 
 
 You could also use the Context Menu and click on `Show Hint Parameters` or you could find it under `Tools > JavaScript Enhancements > Show Hint Parameters`.
 
+## Unused Variables
+
+With this feature you could see your unused variables/functions/classes inside your file. They will be highlighted with a yellow underline and a dot in the gutter:
+
+<p align="center">
+  <img src="https://drive.google.com/uc?authuser=0&id=1fU49U0nyFcjwb6wVcsuCC-oJ7e3EC-BJ&export=download" />
+</p>
+
 ## Flow Goto Definition
 
 If you want know where is the definition of a certain function, class, etc. just go with the cursor on it and use the menu option `Flow Goto Definition` in Context Menu. You could find it under `Tools > JavaScript Enhancements > Flow Goto Definition`.
@@ -61,6 +70,7 @@ Using Command Palette:
 </p>
 
 ## Sort `import`
+
 With this feature you could sort alphabetically all of your `import` inside a file:
 
 <p align="center">
