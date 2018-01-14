@@ -45,7 +45,7 @@ With this feature you could see your unused variables/functions/classes inside y
 
 ## Flow Goto Definition
 
-If you want know where is the definition of a certain function, class, etc. just go with the cursor on it and use the menu option `Flow Goto Definition` in Context Menu. You could find it under `Tools > JavaScript Enhancements > Flow Goto Definition`.
+If you want to go where the definition of a certain function, class, etc. is, just go with the cursor on it and use the Context menu option `Flow Goto Definition` or use the popup of [On Hover Description](#on-hover-description) feature and click on `Go to defintion`. You could find it also under `Tools > JavaScript Enhancements > Flow Goto Definition`.
 
 ## Bookmarks Project
 
