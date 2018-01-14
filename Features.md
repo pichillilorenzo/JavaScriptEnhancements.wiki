@@ -97,7 +97,7 @@ This feature is similar (but much simpler) to the Emmet plugin - "Expand Abbrevi
 
 ## Evaluate JavaScript
 
-With this feature, you could evaluate your javascript code inline using `--eval` or `--print` flag for node.js. Select the rows that you want to evaluate and then:
+With this feature, you could evaluate your javascript code inline using `--print` flag of node.js command. After the code execution, you will see the result and the `Execution Time`. Select the rows that you want to evaluate and then:
 
 <p align="center">
   <img src="https://drive.google.com/uc?authuser=0&id=1wH9GOZDTTlNv5y5LJ3Kh_syBMCsSNlAY&export=download" />
@@ -107,7 +107,9 @@ With this feature, you could evaluate your javascript code inline using `--eval`
   <img src="https://drive.google.com/uc?authuser=0&id=1DxnxpN-X0F9ZNoFVF_NiM_a1_x1fHSp-&export=download" />
 </p>
 
-You could use also this feature directly in the current line with the corresponding menu option.
+You could use also this feature directly on the current line with the corresponding menu option.
+
+**Note**: `undefined` at the end is coming from `node --print`, so don't worry about that!
 
 ## Can I use?
 
