@@ -12,6 +12,7 @@
 * [Features](/pichillilorenzo/JavaScriptEnhancements/wiki/Features)
   * [On Hover Description](/pichillilorenzo/JavaScriptEnhancements/wiki/Features#on-hover-description)
   * [Show Hint Parameters](/pichillilorenzo/JavaScriptEnhancements/wiki/Features#show-hint-parameters)
+  * [Unused Variables](/pichillilorenzo/JavaScriptEnhancements/wiki/Features#unused-variables)
   * [Flow Goto Definition](/pichillilorenzo/JavaScriptEnhancements/wiki/Features#flow-goto-definition)
   * [Bookmarks Project](/pichillilorenzo/JavaScriptEnhancements/wiki/Features#bookmarks-project)
   * [Sort `import`](/pichillilorenzo/JavaScriptEnhancements/wiki/Features#sort-import)
