@@ -43,6 +43,12 @@ With this feature you could see your unused variables/functions/classes inside y
   <img src="https://drive.google.com/uc?authuser=0&id=1fU49U0nyFcjwb6wVcsuCC-oJ7e3EC-BJ&export=download" />
 </p>
 
+You can navigate unused variables/functions/classes opening the Sublime Text Command Palette and typing `Unused Variable:`:
+
+<p align="center">
+  <img src="https://drive.google.com/uc?authuser=0&id=1iaEQlEyU0rlLac5dtZ8p_GAzqiOBmZnz&export=download" />
+</p>
+
 ## Flow Goto Definition
 
 If you want to go where the definition of a certain function, class, etc. is, just go with the cursor on it and use the Context menu option `Flow Goto Definition` or use the popup of [On Hover Description](#on-hover-description) feature and click on `Go to defintion`. You could find it also under `Tools > JavaScript Enhancements > Flow Goto Definition`.
