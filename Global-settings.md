@@ -22,8 +22,12 @@ You can change the global settings going to `Preferences > Package Settings > Ja
   "enable_unused_variables_feature": true
 }
 ```
-`"enable_can_i_use_menu_option"` this option allows you to enable/disable the "Can I use?" feature. 
-`"enable_unused_variables_feature"` this option allows you to enable/disable the "Unused Variables" feature. 
+
+`"enable_keymap"`: this option allow quick enabling/disabling of the default plugin keymaps.
+
+`"enable_can_i_use_menu_option"`: this option allows you to enable/disable the "Can I use?" feature.
+
+`"enable_unused_variables_feature"`: this option allows you to enable/disable the "Unused Variables" feature. 
 
 `"PATH"` value will be **appended** to the **$PATH** environment variable in order to allow this plugin to use/recognize some custom paths that could not be visible to it (example [Fixing nodejs and npm custom path](https://github.com/pichillilorenzo/JavaScriptEnhancements/wiki/Installation#fixing-nodejs-and-npm-custom-path)). **Remember** to use the same syntax for the $PATH environment variable, so you need to start with `:` symbol of your path! Example:
 
