@@ -29,7 +29,7 @@ You can change the global settings going to `Preferences > Package Settings > Ja
 
 `"enable_unused_variables_feature"`: this option allows you to enable/disable the "Unused Variables" feature. 
 
-`"PATH"` value will be **appended** to the **$PATH** environment variable in order to allow this plugin to use/recognize some custom paths that could not be visible to it (example [Fixing nodejs and npm custom path](https://github.com/pichillilorenzo/JavaScriptEnhancements/wiki/Installation#fixing-nodejs-and-npm-custom-path)). **Remember** to use the same syntax for the $PATH environment variable, so you need to start with `:` symbol of your path (for Windows OS is `;` instead)! Example:
+`"PATH"` value will be **appended** to the **$PATH** environment variable in order to allow this plugin to use/recognize some custom paths that could not be visible to it (example [Fixing nodejs and npm custom path](https://github.com/pichillilorenzo/JavaScriptEnhancements/wiki/Installation#fixing-nodejs-and-npm-custom-path)). **Remember** to use the same syntax for the $PATH environment variable, so you need to start with `:` symbol (for Windows OS is `;` instead)! Example:
 
 ```
 {
