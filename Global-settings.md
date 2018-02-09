@@ -1,6 +1,8 @@
 You can change the global settings going to `Preferences > Package Settings > JavaScript Enhancements > Settings`. The default value is:
 ```json
 {
+  "debug_mode": false,
+
   "PATH": "",
   "node_js_custom_path": "node",
   "npm_custom_path": "npm",
@@ -22,6 +24,7 @@ You can change the global settings going to `Preferences > Package Settings > Ja
   "enable_unused_variables_feature": true
 }
 ```
+`"debug_mode"`: this option will enable the debug mode that will print some information about the command executed by node.js on the Sublime Text 3 console (`View > Show Console`)
 
 `"enable_keymap"`: this option allow quick enabling/disabling of the default plugin keymaps.
 
