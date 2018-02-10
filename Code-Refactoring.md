@@ -44,7 +44,7 @@ Exports a function, class or variable to another file and then import it in the 
 
 Put your cursor inside a function expression and then execute the command. You will see a new view opening to the right (see [WindowView](/pichillilorenzo/JavaScriptEnhancements/wiki/WindowView) feature) where you could type in the destination path of the new file and also see the preview. 
 
-If you choose an existing path, then you will be prompt for a confirm to append the exported function to the chosen file. Instead, if you choose a new path, then the exported function will be the **default export**.
+If you choose an existing path, then you will be asked for a confirm to append the exported function to the chosen file. Instead, if you choose a new path, then the exported function will be the **default export**.
 
 <p align="center">
   <img src="https://drive.google.com/uc?authuser=0&id=1uBi3JY5c_5cwGY7fitzvN6pNA2cj7dMS&export=download" />
@@ -74,7 +74,7 @@ Click on the `EXPORT` button and you will get this final result:
 
 Put your cursor inside a class and then execute the command. You will see a new view opening to the right (see [WindowView](/pichillilorenzo/JavaScriptEnhancements/wiki/WindowView) feature) where you could type in the destination path of the new file and also see the preview. 
 
-If you choose an existing path, then you will be prompt for a confirm to append the exported class to the chosen file. Instead, if you choose a new path, then the exported class will be the **default export**.
+If you choose an existing path, then you will be asked for a confirm to append the exported class to the chosen file. Instead, if you choose a new path, then the exported class will be the **default export**.
 
 See [Export Function](#export-function) for screenshots.
 
@@ -82,13 +82,13 @@ See [Export Function](#export-function) for screenshots.
 
 Put your cursor over a variable and then execute the command. You will see a new view opening to the right (see [WindowView](/pichillilorenzo/JavaScriptEnhancements/wiki/WindowView) feature) where you could type in the destination path of the new file and also see the preview. 
 
-If you choose an existing path, then you will be prompt for a confirm to append the exported variable to the chosen file.
+If you choose an existing path, then you will be asked for a confirm to append the exported variable to the chosen file.
 
 See [Export Function](#export-function) for screenshots.
 
 ## Safe Copy
 
-It will copy the current opened JavaScript file in a new file respecting the dependencies imported into it. If the new destination file is an existing file, then you will be prompt to confirm the overwrite.
+It will copy the current opened JavaScript file in a new file respecting the dependencies imported into it. If the new destination file is an existing file, then you will be asked to confirm the overwrite.
 
 **NOTE**: If you want this command checks all the imported/exported JavaScript dependencies and not just those with `@flow`, you need to add `all=true` into the `.flowconfig` `[options]`. See [here](https://flow.org/en/docs/config/options/#toc-all-boolean).
 
@@ -113,15 +113,18 @@ Click on the `COPY` button and you will get this final result:
 
 ## Safe Move
 
-It will move the current opened JavaScript file in a new file respecting the dependencies imported into it. If the new destination file is an existing file, then you will be prompt to confirm the overwrite.
+It will move the current opened JavaScript file in a new file respecting the dependencies imported into it. If the new destination file is an existing file, then you will be asked to confirm the overwrite.
 
 **NOTE**: If you want this command checks all the imported/exported JavaScript dependencies and not just those with `@flow`, you need to add `all=true` into the `.flowconfig` `[options]`. See [here](https://flow.org/en/docs/config/options/#toc-all-boolean).
 
-See [Export Function](#export-function) for screenshots.
+See [Safe Copy](#safe-copy) for screenshots.
+
 ## Safe Delete
 
-It will copy the current opened JavaScript file in a new file respecting the dependencies imported into it. If the new destination file is an existing file, then you will be prompt to confirm the overwrite.
+It will delete the current opened JavaScript file. Clicking on the `PREVIEW` button, you could see a list of files that uses it such as a dependency (`import`). Before deleting the file, you will be asked to confirm it.
 
 **NOTE**: If you want this command checks all the imported/exported JavaScript dependencies and not just those with `@flow`, you need to add `all=true` into the `.flowconfig` `[options]`. See [here](https://flow.org/en/docs/config/options/#toc-all-boolean).
+
+See [Safe Copy](#safe-copy) for screenshots.
 
 </div>
