@@ -55,7 +55,7 @@ Change destination path:
   <img src="https://drive.google.com/uc?authuser=0&id=1gTUyvDh7obtM3_cZdJDeTl9vuy9-WxNo&export=download" />
 </p>
 
-See the preview:
+Click on the `PREVIEW` button to see the preview:
 <p align="center">
   <img src="https://drive.google.com/uc?authuser=0&id=1deT6TInN2epVFl4kiHOYMs6zoAMRbsTb&export=download" />
 </p>
