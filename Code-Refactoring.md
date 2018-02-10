@@ -139,6 +139,17 @@ Creates new function/variable/etc. with original selection as the body. The sele
 Creates new variable with original selection as the body.
 
 <p align="center">
-  <img src="https://drive.google.com/uc?authuser=0&id=1-viOxggpN_GR1MCNk7XrUu55_5-uQZnl&export=download" />
+  <img src="https://drive.google.com/uc?authuser=0&id=1Nv1CgB5S0IWxk01iEuwvI3c7rqN3qDji&export=download" />
 </p>
+
+You will asked also to choose among `let`, `const` and `var`. Moving the selection of this items will update the current view automatically.
+<p align="center">
+  <img src="https://drive.google.com/uc?authuser=0&id=1vgnCzWAAXgDG9aVcRrVLxI-SMZQAw3aH&export=download" />
+</p>
+
+After that, you could change quickly the name of this new variable because of automatic selections:
+<p align="center">
+  <img src="https://drive.google.com/uc?authuser=0&id=1-Jj0r0JnVhta1DKsrMZmkbTWol7-2fCk&export=download" />
+</p>
+
 </div>
