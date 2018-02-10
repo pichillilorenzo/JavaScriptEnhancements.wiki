@@ -44,7 +44,7 @@ Exports a function, class or variable to another file and then import it in the 
 
 Put your cursor inside a function expression and then execute the command. You will see a new view opening to the right (see [WindowView](/pichillilorenzo/JavaScriptEnhancements/wiki/WindowView) feature) where you could type in the destination path of the new file and also see the preview. 
 
-If you choose an existing path, then you will be prompt for a confirm to append the exported function to the chosen file. Instead, if you choose a new path, then the exported function will be the default export.
+If you choose an existing path, then you will be prompt for a confirm to append the exported function to the chosen file. Instead, if you choose a new path, then the exported function will be the **default export**.
 
 <p align="center">
   <img src="https://drive.google.com/uc?authuser=0&id=1uBi3JY5c_5cwGY7fitzvN6pNA2cj7dMS&export=download" />
@@ -74,7 +74,7 @@ Final result:
 
 Put your cursor inside a class and then execute the command. You will see a new view opening to the right (see [WindowView](/pichillilorenzo/JavaScriptEnhancements/wiki/WindowView) feature) where you could type in the destination path of the new file and also see the preview. 
 
-If you choose an existing path, then you will be prompt for a confirm to append the exported class to the chosen file. Instead, if you choose a new path, then the exported class will be the default export.
+If you choose an existing path, then you will be prompt for a confirm to append the exported class to the chosen file. Instead, if you choose a new path, then the exported class will be the **default export**.
 
 See [Export Function](#export-function) for screenshots.
 
