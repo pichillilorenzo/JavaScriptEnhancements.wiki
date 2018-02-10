@@ -13,7 +13,7 @@ Refactor Commands are:
 * [Safe Delete](#safe-delete)
 * [Extract](#extract):
   * [Variable](#extract-variable)
-  * [Field](#extract-field)
+  * [Field](#extract-field) (current method, field declaration, class constructor)
   * [Parameter](#extract-parameter)
   * [Method](#extract-method) (global scope, current scope, class method)
 
@@ -169,6 +169,19 @@ In this case I'm choosing the `Class constructor` option:
 After that, you will see something like this:
 <p align="center">
   <img src="https://drive.google.com/uc?authuser=0&id=1WNspohx3ZGnI9FTYY4C1GAqbY9RYVx8y&export=download" />
+</p>
+
+### Extract Parameter
+
+Add new parameter with original selection on the current function.
+
+<p align="center">
+  <img src="https://drive.google.com/uc?authuser=0&id=1kGqTY2Q6s4ErIiHBiwd78ccQn8-1rnry&export=download" />
+</p>
+
+After that, you could change quickly the name of this new parameter because of automatic selections:
+<p align="center">
+  <img src="https://drive.google.com/uc?authuser=0&id=1-foqlpO5vEYKDEHmYdpUPU_Wc85Qrifw&export=download" />
 </p>
 
 </div>
