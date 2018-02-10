@@ -132,11 +132,11 @@ See [Safe Copy](#safe-copy) for screenshots.
 
 ## Extract
 
-Creates new function/variable/etc. with original selection as the body. The selection NEED to be an **Expression Statement**, otherwise it won't work.
+Creates new function/variable/etc. with original selection as the body. For Variable, Field and Parameter, the selection NEED to be an **Expression Statement**, otherwise it won't work.
 
 ### Extract Variable
 
-Creates new variable with original selection as the body.
+Creates new variable with original selection on the assignment.
 
 <p align="center">
   <img src="https://drive.google.com/uc?authuser=0&id=1Nv1CgB5S0IWxk01iEuwvI3c7rqN3qDji&export=download" />
@@ -150,6 +150,25 @@ You will asked also to choose among `let`, `const` and `var`. Moving the selecti
 After that, you could change quickly the name of this new variable because of automatic selections:
 <p align="center">
   <img src="https://drive.google.com/uc?authuser=0&id=1-Jj0r0JnVhta1DKsrMZmkbTWol7-2fCk&export=download" />
+</p>
+
+### Extract Field
+
+Creates new field with original selection on the assignment.
+
+You will see a new view opening to the right (see [WindowView](/pichillilorenzo/JavaScriptEnhancements/wiki/WindowView) feature) where you could type in the field name and also in which scope it need to be added: 
+<p align="center">
+  <img src="https://drive.google.com/uc?authuser=0&id=1DtaAbAYiAutEZXzPbxRoUvnFQOzM7q4R&export=download" />
+</p>
+
+In this case I'm choosing the `Class constructor` option:
+<p align="center">
+  <img src="https://drive.google.com/uc?authuser=0&id=1qbCVIBRWeSGAMKaXBmyWgrWBHhp31r89&export=download" />
+</p>
+
+After that, you will see something like this:
+<p align="center">
+  <img src="https://drive.google.com/uc?authuser=0&id=1WNspohx3ZGnI9FTYY4C1GAqbY9RYVx8y&export=download" />
 </p>
 
 </div>
