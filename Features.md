@@ -133,7 +133,7 @@ Just put the cursor on the word you want to check, then open the Context Menu an
   <img src="https://drive.google.com/uc?authuser=0&id=1S1ZGaFAkT4X2ylri1I0kB9UOyOPGMC04&export=download" />
 </p>
 
-You could use also the default key binding: `ctrl+alt+w`.
+You could use also the default key binding: `super` + `alt` + `w`.
 
 After selecting an item from the list, it will appear a popup with all information about it:
 
