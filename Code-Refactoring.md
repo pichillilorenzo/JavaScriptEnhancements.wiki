@@ -87,6 +87,7 @@ If you choose an existing path, then you will be asked for a confirm to append t
 See [Export Function](#export-function) for screenshots.
 
 ## Safe Copy
+[Context Menu, Main Menu, Side Bar Menu]
 
 It will copy the current opened JavaScript file in a new file respecting the dependencies imported into it. If the new destination file is an existing file, then you will be asked to confirm the overwrite.
 
@@ -112,6 +113,7 @@ Click on the `COPY` button and you will get this final result:
 </p>
 
 ## Safe Move
+[Context Menu, Main Menu, Side Bar Menu]
 
 It will move the current opened JavaScript file in a new file respecting the dependencies imported into it. If the new destination file is an existing file, then you will be asked to confirm the overwrite.
 
@@ -120,6 +122,7 @@ It will move the current opened JavaScript file in a new file respecting the dep
 See [Safe Copy](#safe-copy) for screenshots.
 
 ## Safe Delete
+[Context Menu, Main Menu, Side Bar Menu]
 
 It will delete the current opened JavaScript file. Clicking on the `PREVIEW` button, you could see a list of files that uses it such as a dependency (`import`). Before deleting the file, you will be asked to confirm it.
 
