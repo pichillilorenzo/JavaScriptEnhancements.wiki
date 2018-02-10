@@ -115,7 +115,7 @@ Click on the `COPY` button and you will get this final result:
 ## Safe Move
 [Context Menu, Main Menu, Side Bar Menu]
 
-It will move the current opened JavaScript file in a new file respecting the dependencies imported into it. If the new destination file is an existing file, then you will be asked to confirm the overwrite.
+It will move the current opened JavaScript file in a new file respecting the dependencies imported into it and it will also update the path on the `import` statement of the files that uses it such as a dependency. If the new destination file is an existing file, then you will be asked to confirm the overwrite.
 
 **NOTE**: If you want this command checks all the imported/exported JavaScript dependencies and not just those with `@flow`, you need to add `all=true` into the `.flowconfig` `[options]`. See [here](https://flow.org/en/docs/config/options/#toc-all-boolean).
 
