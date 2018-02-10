@@ -130,4 +130,15 @@ It will delete the current opened JavaScript file. Clicking on the `PREVIEW` but
 
 See [Safe Copy](#safe-copy) for screenshots.
 
+## Extract
+
+Creates new function/variable/etc. with original selection as the body. The selection NEED to be an **Expression Statement**, otherwise it won't work.
+
+### Extract Variable
+
+Creates new variable with original selection as the body.
+
+<p align="center">
+  <img src="https://drive.google.com/uc?authuser=0&id=1-viOxggpN_GR1MCNk7XrUu55_5-uQZnl&export=download" />
+</p>
 </div>
