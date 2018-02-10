@@ -86,4 +86,42 @@ If you choose an existing path, then you will be prompt for a confirm to append 
 
 See [Export Function](#export-function) for screenshots.
 
+## Safe Copy
+
+It will copy the current opened JavaScript file in a new file respecting the dependencies imported into it. If the new destination file is an existing file, then you will be prompt to confirm the overwrite.
+
+**NOTE**: If you want this command checks all the imported/exported JavaScript dependencies and not just those with `@flow`, you need to add `all=true` into the `.flowconfig` `[options]`. See [here](https://flow.org/en/docs/config/options/#toc-all-boolean).
+
+<p align="center">
+  <img src="https://drive.google.com/uc?authuser=0&id=1cv7zONk2wp4Q6R0uTZ54_YNAKyeOBEqP&export=download" />
+</p>
+
+Change destination path or use the [Folder Explorer](/pichillilorenzo/JavaScriptEnhancements/wiki/Folder-Explorer) feature to navigate through your folders:
+<p align="center">
+  <img src="https://drive.google.com/uc?authuser=0&id=1U1Gz33-90TXgeaSQuzAyegMt_nq7gpkR&export=download" />
+</p>
+
+Click on the `PREVIEW` button to see the preview:
+<p align="center">
+  <img src="https://drive.google.com/uc?authuser=0&id=1-viOxggpN_GR1MCNk7XrUu55_5-uQZnl&export=download" />
+</p>
+
+Click on the `COPY` button and you will get this final result:
+<p align="center">
+  <img src="https://drive.google.com/uc?authuser=0&id=1BaJ5sx5-mMrfTG48vMw1YwkPyL7X0huk&export=download" />
+</p>
+
+## Safe Move
+
+It will move the current opened JavaScript file in a new file respecting the dependencies imported into it. If the new destination file is an existing file, then you will be prompt to confirm the overwrite.
+
+**NOTE**: If you want this command checks all the imported/exported JavaScript dependencies and not just those with `@flow`, you need to add `all=true` into the `.flowconfig` `[options]`. See [here](https://flow.org/en/docs/config/options/#toc-all-boolean).
+
+See [Export Function](#export-function) for screenshots.
+## Safe Delete
+
+It will copy the current opened JavaScript file in a new file respecting the dependencies imported into it. If the new destination file is an existing file, then you will be prompt to confirm the overwrite.
+
+**NOTE**: If you want this command checks all the imported/exported JavaScript dependencies and not just those with `@flow`, you need to add `all=true` into the `.flowconfig` `[options]`. See [here](https://flow.org/en/docs/config/options/#toc-all-boolean).
+
 </div>
