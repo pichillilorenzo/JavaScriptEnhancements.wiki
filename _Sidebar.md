@@ -27,5 +27,6 @@
   * [Sort array](/pichillilorenzo/JavaScriptEnhancements/wiki/Features#sort-array)
   * [Split string lines to variable](/pichillilorenzo/JavaScriptEnhancements/wiki/Features#split-string-lines-to-variable)
 * [WindowView](/pichillilorenzo/JavaScriptEnhancements/wiki/WindowView)
+* [Folder Explorer](/pichillilorenzo/JavaScriptEnhancements/wiki/Folder-Explorer)
 * [How to use the terminal (TerminalView plugin)](/pichillilorenzo/JavaScriptEnhancements/wiki/How-to-use-the-terminal-(TerminalView-plugin))
 * [Support](/pichillilorenzo/JavaScriptEnhancements/wiki/Support)
