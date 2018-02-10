@@ -42,7 +42,7 @@ Exports a function, class or variable to another file and then import it in the 
 
 ### Function
 
-Put your cursor inside a function expression and then execute the command. You will see a new view opening to the right (see [WindowView](/pichillilorenzo/JavaScriptEnhancements/wiki/WindowView)) where you could type in the destination path of the new file and also see the preview. 
+Put your cursor inside a function expression and then execute the command. You will see a new view opening to the right (see [WindowView](/pichillilorenzo/JavaScriptEnhancements/wiki/WindowView) feature) where you could type in the destination path of the new file and also see the preview. 
 
 If you choose an existing path, then you will be prompt for a confirm to append the exported function to the chosen file.
 
@@ -60,7 +60,7 @@ See the preview:
   <img src="https://drive.google.com/uc?authuser=0&id=1deT6TInN2epVFl4kiHOYMs6zoAMRbsTb&export=download" />
 </p>
 
-You could also use the [Folder Explorer](/pichillilorenzo/JavaScriptEnhancements/wiki/Folder-Explorer) to navigate through your folders:
+You could also use the [Folder Explorer](/pichillilorenzo/JavaScriptEnhancements/wiki/Folder-Explorer) feature to navigate through your folders:
 <p align="center">
   <img src="https://drive.google.com/uc?authuser=0&id=17kV445gOAesS_ZaLsQfaSqCExdAEhQh0&export=download" />
 </p>
