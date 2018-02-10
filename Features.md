@@ -186,8 +186,13 @@ This is a feature that you could find in the Context Menu. To enable this option
 * try catch statement
 * try finally statement
 * try catch finally statement
-* block {}
 * function
+* anonymous function
+* arrow function
+* async function
+* iife function
+* generator function
+* block {}
 
 These options work also on multiple selections at once.
 
