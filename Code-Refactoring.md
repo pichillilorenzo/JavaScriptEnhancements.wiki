@@ -80,7 +80,7 @@ See [Export Function](#export-function) for screenshots.
 
 ### Export Variable
 
-Put your cursor inside a variable and then execute the command. You will see a new view opening to the right (see [WindowView](/pichillilorenzo/JavaScriptEnhancements/wiki/WindowView) feature) where you could type in the destination path of the new file and also see the preview. 
+Put your cursor over a variable and then execute the command. You will see a new view opening to the right (see [WindowView](/pichillilorenzo/JavaScriptEnhancements/wiki/WindowView) feature) where you could type in the destination path of the new file and also see the preview. 
 
 If you choose an existing path, then you will be prompt for a confirm to append the exported variable to the chosen file.
 
