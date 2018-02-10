@@ -27,7 +27,7 @@ Just put the cursor over a name of a function, property, etc. and you will see a
 
 ## Show Hint Parameters
 
-If you want know the parameters of a function, just use the default key binding `ctrl+alt+s`:
+If you want know the parameters of a function, just use the default key binding `super` + `alt` + `s`:
 
 <p align="center">
   <img src="https://drive.google.com/uc?authuser=0&id=1PsWpV4XfGpNgUuKl0N8Ap8r4xLlZ_J1K&export=download" />
