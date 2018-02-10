@@ -65,7 +65,7 @@ You could also use the [Folder Explorer](/pichillilorenzo/JavaScriptEnhancements
   <img src="https://drive.google.com/uc?authuser=0&id=17kV445gOAesS_ZaLsQfaSqCExdAEhQh0&export=download" />
 </p>
 
-Final result:
+Click on the `EXPORT` button and you will get this final result:
 <p align="center">
   <img src="https://drive.google.com/uc?authuser=0&id=1fu2FI9t1AfO7gTplaQ7dBuVtngSa8-oK&export=download" />
 </p>
