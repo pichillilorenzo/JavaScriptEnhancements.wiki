@@ -5,17 +5,17 @@ You could find refactor commands on the Main Menu under `Tools > JavaScript Refa
 Refactor Commands are:
 * [Convert to arrow function](#convert-to-arrow-function)
 * [Export](#export):
-  * [Function]()
-  * [Class]()
-  * [Variable]()
-* [Safe Copy]()
-* [Safe Move]()
-* [Safe Delete]()
-* [Extract]():
-  * [Variable]()
-  * [Field]()
-  * [Parameter]()
-  * [Method]() (global scope, current scope, class method)
+  * [Function](#export-function)
+  * [Class](#export-class)
+  * [Variable](#export-variable)
+* [Safe Copy](#safe-copy)
+* [Safe Move](#safe-move)
+* [Safe Delete](#safe-delete)
+* [Extract](#extract):
+  * [Variable](#extract-variable)
+  * [Field](#extract-field)
+  * [Parameter](#extract-parameter)
+  * [Method](#extract-method) (global scope, current scope, class method)
 
 ## Convert to arrow function
 [Context Menu, Main Menu]
@@ -40,11 +40,11 @@ setInterval(() => {
 
 Exports a function, class or variable to another file and then import it in the current one.
 
-### Function
+### Export Function
 
 Put your cursor inside a function expression and then execute the command. You will see a new view opening to the right (see [WindowView](/pichillilorenzo/JavaScriptEnhancements/wiki/WindowView) feature) where you could type in the destination path of the new file and also see the preview. 
 
-If you choose an existing path, then you will be prompt for a confirm to append the exported function to the chosen file.
+If you choose an existing path, then you will be prompt for a confirm to append the exported function to the chosen file. Instead, if you choose a new path, then the exported function will be the default export.
 
 <p align="center">
   <img src="https://drive.google.com/uc?authuser=0&id=1uBi3JY5c_5cwGY7fitzvN6pNA2cj7dMS&export=download" />
@@ -69,5 +69,21 @@ Final result:
 <p align="center">
   <img src="https://drive.google.com/uc?authuser=0&id=1fu2FI9t1AfO7gTplaQ7dBuVtngSa8-oK&export=download" />
 </p>
+
+### Export Class
+
+Put your cursor inside a class and then execute the command. You will see a new view opening to the right (see [WindowView](/pichillilorenzo/JavaScriptEnhancements/wiki/WindowView) feature) where you could type in the destination path of the new file and also see the preview. 
+
+If you choose an existing path, then you will be prompt for a confirm to append the exported class to the chosen file. Instead, if you choose a new path, then the exported class will be the default export.
+
+See [Export Function](#export-function) for screenshots.
+
+### Export Variable
+
+Put your cursor inside a variable and then execute the command. You will see a new view opening to the right (see [WindowView](/pichillilorenzo/JavaScriptEnhancements/wiki/WindowView) feature) where you could type in the destination path of the new file and also see the preview. 
+
+If you choose an existing path, then you will be prompt for a confirm to append the exported variable to the chosen file.
+
+See [Export Function](#export-function) for screenshots.
 
 </div>
