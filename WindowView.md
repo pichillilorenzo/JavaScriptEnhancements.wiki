@@ -1,6 +1,6 @@
 <div align="justify">
 
-Because Sublime Text doesn't have any API that allows to create a window with more than one text input, select box, etc., I created this feature in order to allow the user to set more inputs in the same view and click links or buttons with different callbacks rather than to be restricted only to show up multiple times a simple Sublime Text input panel.
+Because Sublime Text doesn't have any API that allows to create a window with more than one text input, select box, etc., I created this feature in order to allow the user to set more **inputs** in the same view and click **links** or **buttons** with different callbacks rather than to be restricted only to show up multiple times a simple Sublime Text input panel.
 
 This feature is used for example in some [Code Refactoring](https://github.com/pichillilorenzo/JavaScriptEnhancements/wiki/Code-Refactoring) commands. 
 Some quick examples are:
