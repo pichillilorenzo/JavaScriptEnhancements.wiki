@@ -15,4 +15,10 @@ Some quick examples are:
 
 ### Keymap
 
+Shortcut | Description
+--- | ---
+`tab` | Go to next input text field
+`shift` + `tab` | Same as `tab`
+`super` + `alt` + `a` | Select all the text in an input text field
+
 </div>
