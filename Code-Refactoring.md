@@ -131,6 +131,7 @@ It will delete the current opened JavaScript file. Clicking on the `PREVIEW` but
 See [Safe Copy](#safe-copy) for screenshots.
 
 ## Extract
+[Context Menu, Main Menu]
 
 Creates new function/variable/etc. with original selection as the body. For Variable, Field and Parameter, the selection NEED to be an **Expression Statement**, otherwise it won't work.
 
@@ -173,7 +174,7 @@ After that, you will see something like this:
 
 ### Extract Parameter
 
-Add new parameter with original selection on the current function.
+Adds new parameter with original selection on the current function.
 
 <p align="center">
   <img src="https://drive.google.com/uc?authuser=0&id=1kGqTY2Q6s4ErIiHBiwd78ccQn8-1rnry&export=download" />
@@ -182,6 +183,50 @@ Add new parameter with original selection on the current function.
 After that, you could change quickly the name of this new parameter because of automatic selections:
 <p align="center">
   <img src="https://drive.google.com/uc?authuser=0&id=1-foqlpO5vEYKDEHmYdpUPU_Wc85Qrifw&export=download" />
+</p>
+
+### Extract Method
+
+Adds new function to global/current scope or adds a new class method to the current class with original selection as the body.
+
+You will see a new view opening to the right (see [WindowView](/pichillilorenzo/JavaScriptEnhancements/wiki/WindowView) feature) where you could type in the function name, parameters and also in which scope it need to be added: 
+
+<p align="center">
+  <img src="https://drive.google.com/uc?authuser=0&id=11WvSQMNEI2A-A4ZUAmq4PFx6XD9sehlI&export=download" />
+</p>
+
+<p align="center">
+  <img src="https://drive.google.com/uc?authuser=0&id=1ZBUtH1-GmpVwzzV51SAEHUeY_I3ysw11&export=download" />
+</p>
+
+In this example I'm choosing the `Global scope`:
+<p align="center">
+  <img src="https://drive.google.com/uc?authuser=0&id=1zNlm1YpAWT_f6IBzrmIFlOSHhYj48F5A&export=download" />
+</p>
+
+And you will get this:
+<p align="center">
+  <img src="https://drive.google.com/uc?authuser=0&id=1l-IYor5sQpQ6tYYWgY4yUntbr63eYio0&export=download" />
+</p>
+
+In this other example I'm choosing the `Current scope`:
+<p align="center">
+  <img src="https://drive.google.com/uc?authuser=0&id=1jqnyA10l-elBAAKl-ImA_hutjhTAB_tI&export=download" />
+</p>
+
+And you will get this:
+<p align="center">
+  <img src="https://drive.google.com/uc?authuser=0&id=1WmiJ0eu6hXk4wdeQmOkVHUflwv8W0GuJ&export=download" />
+</p>
+
+In this other example I'm choosing the `Class method`:
+<p align="center">
+  <img src="https://drive.google.com/uc?authuser=0&id=1UON09wVKHSHqgxma3CbDviArrvv-yfmE&export=download" />
+</p>
+
+And you will get this:
+<p align="center">
+  <img src="https://drive.google.com/uc?authuser=0&id=1HS8U4VZVneHkOOFfY3BlbxTXI3-wJTKO&export=download" />
 </p>
 
 </div>
