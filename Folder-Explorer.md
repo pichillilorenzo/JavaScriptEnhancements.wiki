@@ -1,6 +1,6 @@
 <div align="justify">
 
-This feature allows the user to navigate through folders the system and choose a file or a directory based on the current command executed. This feature, according to the command executed, could show files and directories, only files or only directories.
+This feature allows the user to navigate through folders the system and choose a file or a directory based on the current command executed. This feature shows the current directory on the top of the popup and, according to the command executed, could show files and directories, only files or only directories.
 
 **NOTE**: This popup will show up until you click on the `close` button. This is done in order to don't close it automatically when the user click outside the current context for some reasons. Also because Sublime Text popups will close automatically when the user click outside of it.
 
