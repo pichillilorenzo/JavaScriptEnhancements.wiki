@@ -1,6 +1,6 @@
 <div align="justify">
 
-Create a new Ionic v2 project (for this type of project, I advice you to install the [TypeScript](https://github.com/Microsoft/TypeScript-Sublime-Plugin) plugin in order to work with typescript files, because Flow wont work on this kind of files). After choosing the project path and your `ionic` custom path (`ionic` is the default value used), you will have something like this view: 
+Choose Ionic v2 from the list showed [here](https://github.com/pichillilorenzo/JavaScriptEnhancements/wiki/Creating-a-JavaScript-Project) (for this type of project, I advice you to install the [TypeScript](https://github.com/Microsoft/TypeScript-Sublime-Plugin) plugin in order to work with typescript files, because Flow wont work on this kind of files). After choosing the project path and your `ionic` custom path (`ionic` is the default value used), you will have something like this view: 
 
 <p align="center">
   <img src="https://drive.google.com/uc?authuser=0&id=1eL9vv4vB5KrXRezOT88WIKxl0KGnI4vR&export=download" />
