@@ -21,7 +21,7 @@ You can change the global settings going to `Preferences > Package Settings > Ja
   "enable_keymap": true,
 
   "enable_can_i_use_menu_option": true,
-  "enable_unused_variables_feature": true
+  "enable_unused_variables_feature": true,
 
   "carbon_background_color": "rgba(12, 108, 189, 1)",
   "carbon_theme": "seti",
