@@ -42,6 +42,20 @@ With this feature you could see your unused variables/functions/classes inside y
 <p align="center">
   <img src="https://drive.google.com/uc?authuser=0&id=1fU49U0nyFcjwb6wVcsuCC-oJ7e3EC-BJ&export=download" />
 </p>
+<!-- start screenshot code -->
+<!--
+// @flow
+
+let unusedVariable = 42
+
+function unusedFunction () {
+  return false
+}
+
+let myVariable = true
+console.log(myVariable)
+-->
+<!-- end screenshot code -->
 
 You can navigate unused variables/functions/classes opening the Sublime Text Command Palette and typing `Unused Variable:`:
 
