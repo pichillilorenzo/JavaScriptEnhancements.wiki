@@ -5,9 +5,30 @@ Type checking is done by Flow. To permit Flow to type check your files in the pr
 <p align="center">
   <img src="https://drive.google.com/uc?authuser=0&id=1r8IDItL03tPFwCCsTIdW54rRpascnHAF&export=download" />
 </p>
+<!-- start screenshot code -->
+<!-- 
+// @flow
+
+function myFunc(arg1: number, arg2: string): boolean {
+  return arg1.toString() == arg2
+}
+
+myFunc(true, "12")
+-->
+<!-- end screenshot code -->
+
 <p align="center">
   <img src="https://drive.google.com/uc?authuser=0&id=1hjtcvuMNZe7NP3_nE10X_6qEEbLvl-AA&export=download" />
 </p>
+<!-- start screenshot code -->
+<!-- 
+// @flow
+
+let number = 42;
+number.test_function
+number.another_test_function
+-->
+<!-- end screenshot code -->
 
 You could also copy to clipboard the error.
 
