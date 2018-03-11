@@ -15,7 +15,7 @@ Feature list:
 * [Delete Surrounded](#delete-surrounded)
 * [Create Class from object literal](#create-class-from-object-literal)
 * [Sort array](#sort-array)
-* [Split string lines to variable](#split-string-lines-to-variable)
+* [String lines to concat](#string-lines-to-concat)
 
 ## On Hover Description
 
@@ -301,7 +301,7 @@ After clicking on `Sort array ASC` you will see:
 let foo = [ 0, 1, 3, 9, 50, 76 ]
 ```
 
-## Split string lines to variable
+## String lines to concat
 
 This is a feature that you could find in the Context Menu. Just put the cursor between a string with multiple lines and this option will appear in the context menu. It will split the string and, for each line, it will be concatenated to a variable named `str`.
 
@@ -314,7 +314,7 @@ multiple lines
 `
 ```
 
-After clicking on `Split string lines to variable` you will see:
+After clicking on `String lines to concat` you will see:
 
 ```javascript
 let str = ""
