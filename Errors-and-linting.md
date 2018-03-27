@@ -56,7 +56,7 @@ You can navigate errors in a project using:
 
 Shortcut | Description
 --- | ---
-`super` + `alt` + `c` | Go to next JavaScript error
+`super` + `alt` + `b` | Go to next JavaScript error
 `super` + `alt` + `v` | Go to previous JavaScript error
 
 or opening the Sublime Text Command Palette and typing `Flow: `:
