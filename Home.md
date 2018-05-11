@@ -43,4 +43,12 @@ It will use [Flow](https://github.com/facebook/flow) for type checking and auto-
 
 You can find more information about Flow on [flow.org](https://flow.org)
 
+## Do you want to help me develop this plugin? Become a member of the team!
+
+I'm searching for people that want help me develop this plugin in their spare time! If you are interested in this open-source project and you want work on this, send me an email specifying your knowledge about the Python programming language and any other information and that you find useful. In case you don't know Python, specify in what and how you want contribute! I want create at least a small team that want help me.
+
+A first introduction to contribution can be found on [CONTRIBUTING.md](https://github.com/pichillilorenzo/JavaScriptEnhancements/blob/master/CONTRIBUTING.md).
+
+Thanks in advance to all of you! 😄.
+
 </div>
