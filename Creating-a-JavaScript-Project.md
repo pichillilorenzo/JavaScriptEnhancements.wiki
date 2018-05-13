@@ -1,5 +1,9 @@
 <div align="justify">
 
+> **NOTE**: Do you have already a JavaScript Project? 
+>
+> Then see: [Using it with an existing project](https://github.com/pichillilorenzo/JavaScriptEnhancements/wiki/Using-it-with-an-existing-project).
+
 To create a new project go to `Project > Create JavaScript Project`. 
 
 <p align="center">
