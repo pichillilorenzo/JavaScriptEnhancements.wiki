@@ -17,6 +17,8 @@ Refactor Commands are:
   * [Parameter](#extract-parameter)
   * [Method](#extract-method) (global scope, current scope, class method)
 
+Some of these feature, such as [Safe Move](#safe-move), will work only on JavaScript projects (see [Creating a JavaScript Project](https://github.com/pichillilorenzo/JavaScriptEnhancements/wiki/Creating-a-JavaScript-Project) page).
+
 ## Convert to arrow function
 [Context Menu, Main Menu]
 
