@@ -1,5 +1,7 @@
 <div align="justify">
 
+First of all you need to create a JavaScript project (see [Creating a JavaScript Project](https://github.com/pichillilorenzo/JavaScriptEnhancements/wiki/Creating-a-JavaScript-Project) page). Also, see below to know how to enable it in non-project files.
+
 Type checking is done by Flow. To permit Flow to type check your files in the project, you must add the `// @flow` comment (see how it works: [Flow - Docs](https://flow.org/en/docs/) and [.flowconfig](https://flow.org/en/docs/config/)). To see what is the error, go with the cursor over the text. It will appear a red box with the error, like this:
 
 <p align="center">
