@@ -27,7 +27,7 @@ Just put the cursor over a name of a function, property, etc. and you will see a
 
 ## Show Hint Parameters
 
-If you want know the parameters of a function, just use the default key binding `super` + `alt` + `s`:
+If you want know the parameters of a function, just use the default key binding `super` + `alt` + `h`:
 
 <p align="center">
   <img src="https://drive.google.com/uc?authuser=0&id=1PsWpV4XfGpNgUuKl0N8Ap8r4xLlZ_J1K&export=download" />
@@ -147,7 +147,7 @@ Just put the cursor on the word you want to check, then open the Context Menu an
   <img src="https://drive.google.com/uc?authuser=0&id=1S1ZGaFAkT4X2ylri1I0kB9UOyOPGMC04&export=download" />
 </p>
 
-You could use also the default key binding: `super` + `alt` + `w`.
+You could use also the default key binding: `super` + `alt` + j`.
 
 After selecting an item from the list, it will appear a popup with all information about it:
 
