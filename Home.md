@@ -1,6 +1,6 @@
 <div align="justify">
 
-Welcome to the JavaScriptEnhancements wiki!
+Welcome to the JavaScriptEnhancements wiki! [![Share on Twitter](https://img.shields.io/twitter/url/http/shields.io.svg?style=social)](https://twitter.com/intent/tweet?text=Turn%20Sublime%20Text%203%20into%20a%20JavaScript%20IDE%20&url=https://github.com/pichillilorenzo/JavaScriptEnhancements&hashtags=javascript,ide,plugin,sublimetext3,editor) [![Share on Facebook](https://img.shields.io/badge/share-facebook-blue.svg?longCache=true&style=flat&colorB=%234267b2)](hhttp://www.facebook.com/sharer.php?u=https://github.com/pichillilorenzo/JavaScriptEnhancements)
 
 This is a **[Sublime Text 3](https://www.sublimetext.com/) plugin** that helps you to create, develop and manage JavaScript projects.
 
